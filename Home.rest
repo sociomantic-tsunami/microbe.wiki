@@ -1,38 +1,26 @@
 µ.js
+
+**Class Microbe**
 ```
 /**
- * Class Microbe
- *
  * Constructor.
  * Either selects or creates an HTML element and wraps in into an Microbe instance.
  * Usage:   µ('div#test')   ---> selection
  *          µ('<div#test>') ---> creation
  *
- * @param   _selector   string or HTMLElement   HTML selector
- * @param   _scope      HTMLElement             scope to look inside
- * @param   _elements   HTMLElement(s)          elements to fill Microbe with (optional)
+ * @param   _selector   string or HTMLElement or array    HTML selector
+ * @param   _scope      string or HTMLElement             scope to look inside
+ * @param   _elements   HTMLElement(s)                    elements to fill Microbe with (optional)
  *
  * @return  Microbe
  */
-Microbe =  function( _selector, _scope, _elements )
+µ( _selector, [ _scope, _elements ] )
 ```
 
 
+**Add Class**
 ```
 /**
- * µ constructor
- *
- * builds the µ object
- *
- * @return µ
- */
-var Microbe = function( selector, scope, elements )
-```
-
-```
-/**
- * Add Class
- *
  * Method adds the given class from the current object or the given element.
  *
  * @param   _class      string       class to add
@@ -40,24 +28,24 @@ var Microbe = function( selector, scope, elements )
  *
  * @return  Microbe
  */
-addClass : function( _class, _el )
+.addClass( _class, [ _el ] )
 ```
 
+
+**Append Element**
 ```
 /**
- * Append Element
- *
  * @param  {[type]} _ele    [description]
  * @param  {[type]} _parent [description]
  * @return {[type]}         [description]
  */
-append : function( _el, _parent )
+.append( _el, [ _parent ] )
 ```
 
+
+**Alter/Get Attribute**
 ```
  /**
- * Alter/Get Attribute
- *
  * Changes the attribute by writing the given property and value to the
  * supplied elements. (properties should be supplied in javascript format).
  * If the value is omitted, simply returns the current attribute value  of the
@@ -69,13 +57,13 @@ append : function( _el, _parent )
  *
  * @return  mixed ( Microbe or string or array of strings)
  */
-attr : function ( _attribute, _value, _el)
+.attr ( _attribute, [ _value, _el ] )
 ```
 
+
+**Bind Events**
 ```
  /**
- * Bind Events
- *
  * Methods binds an event to the HTMLElements of the current object or to the
  * given element.
  *
@@ -86,25 +74,25 @@ attr : function ( _attribute, _value, _el)
  *
  * @return  Microbe
  */
-bind : function ( _event, _callback, _el )
+.bind ( _event, _callback, [ _el ] )
 ```
 
+
+**Get Children**
 ```
 /**
- * Get Children
- *
  * gets an array or all the given element's children
  *
  * @param  {[type]} _el [description]
  * @return {[type]}     [description]
  */
-children : function( _el )
+.children( [ _el ] )
 ```
 
+
+**Create Element**
 ```
 /**
- * Create Element
- *
  * Method creates a Microbe from an element or a new element of the passed string, and
  * returns the Microbe
  *
@@ -112,13 +100,13 @@ children : function( _el )
  *
  * @return  Microbe
  */
-create : function ( _el )
+.create ( _el )
 ```
 
+
+**Alter/Get CSS**
 ```
 /**
- * Alter/Get CSS
- *
  * Changes the CSS by writing the given property and value inline to the
  * supplied elements. (properties should be supplied in javascript format).
  * If the value is omitted, simply returns the current css value of the element.
@@ -129,60 +117,60 @@ create : function ( _el )
  *
  * @return  mixed ( Microbe or string or array of strings)
  */
-css : function ( _property, _value, _el)
+.css ( _property, [ _value, _el ] )
 ```
 
+
+**For each**
 ```
 /**
- * For each
- *
  * Methods iterates through all the elements an executes function on each of them
  *
  * @return  Array
  */
-each : function( _callback )
+.each( _callback )
 ```
 
+
+**Get First Element**
 ```
 /**
- * Get First Element
- *
  * Methods gets the first HTML Elements of the current object, and wrap it in
  * Microbe for chaining purpose.
  *
  * @return  Microbe
  */
-first : function ()
+.first()
 ```
 
+
+**Get value**
 ```
 /**
- * Get value
- *
  * gets the element in the appropriate index
  *
  * @param  {element object or array} _el object to find the index of (optional)
  * @return {array}                       array of indexes
  */
-get : function( index )
+.get( index )
 ```
 
+
+**Get Parent Index**
 ```
 /**
- * Get Parent Index
- *
  * gets the index of the item in it's parentNode's children array
  *
  * @param  {element object or array} _el object to find the index of (optional)
  * @return {array}                       array of indexes
  */
-getParentIndex : function( _el )
+.getParentIndex( _el )
 ```
 
+
+**Has Class**
 ```
 /**
- * Has Class
- *
  * Method checks if the current object or the given element has the given class
  *
  * @param   _class      string       class to check
@@ -190,13 +178,13 @@ getParentIndex : function( _el )
  *
  * @return  Microbe
  */
-hasClass : function( _class, _el )
+.hasClass( _class, [ _el ] )
 ```
 
+
+**Alter/Get inner HTML**
 ```
 /**
- * Alter/Get inner HTML
- *
  * Changes the innerHtml to the supplied string.
  * If the value is omitted, simply returns the current inner html value of the element.
  *
@@ -205,24 +193,24 @@ hasClass : function( _class, _el )
  *
  * @return  mixed ( Microbe or string or array of strings)
 */
-html : function ( _value, _el)
+.html ( [ _value, _el ] )
 ```
 
+
+**Index of**
 ```
 /** 
- * Index of
- *
  * 
  *
  * @return {void}
  */
-indexOf : function( _el )
+.indexOf( _el )
 ```
 
+
+**Insert After**
 ```
 /**
- * Insert After
- *
  * Inserts the given element after each of the elements given (or passed through this).
  * if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
  *
@@ -233,53 +221,53 @@ indexOf : function( _el )
  *
  * @return Microbe
  */
-insertAfter : function( _elAfter, _el )
+.insertAfter( _elAfter, [ _el ] )
 ```
 
+
+**Get Last Element**
 ```
 /**
- * Get Last Element
- *
  * Methods gets the last HTML Elements of the current object, and wrap it in
  * Microbe for chaining purpose.
  *
  * @return  Microbe
  */
-last : function ()
+.last ()
 ```
 
 ```
-map : function( callback )
+.map( callback )
 ```
 
+
+**Get Parent**
 ```
 /**
- * Get Parent
- *
  * sets all elements in µ to their parent nodes
  *
  * @param  {[type]} _el [description]
  * @return {[type]}     [description]
  */
-parent : function( _el )
+.parent( [ _el ] )
 ```
 
+
+**Remove Element**
 ```
 /**
- * Remove Element
- *
  * removes an element or elements from the dom
  *
  * @param  {[type]} _el [description]
  * @return {[type]}     [description]
  */
-remove : function( _el )
+.remove( [ _el ] )
 ```
 
+
+**Remove Class**
 ```
 /**
- * Remove Class
- *
  * Method removes the given class from the current object or the given element.
  *
  * @param   _class      string       class to remove
@@ -287,23 +275,23 @@ remove : function( _el )
  *
  * @return  Microbe
  */
-removeClass : function( _class, _el )
+.removeClass( _class, [ _el ] )
 ```
 
+
+**Splice**
 ```
 /**
- * Splice
- *
  *
  *
  */
-splice : function( _start, _end )
+.splice( _start, _end )
 ```
 
+
+**Alter/Get inner Text**
 ```
 /**
- * Alter/Get inner Text
- *
  * Changes the inner text to the supplied string.
  * If the value is
  * If the value is omitted, simply returns the current inner html value of the element.
@@ -313,24 +301,24 @@ splice : function( _start, _end )
  *
  * @return  mixed ( Microbe or string or array of strings)
  */
-text : function ( _value, _el)
+.text ( [ _value, _el ] )
 ```
 
+
+**To array**
 ```
 /**
- * To array
- *
  * Methods returns all the elements in an array.
  *
  * @return  Array
  */
-toArray : function( _el )
+.toArray( [ _el ] )
 ```
 
+
+**Toggle Class**
 ```
 /**
- * Toggle Class
- *
  * Methods calls removeClass or removeClass from the current object or given
  * element.
  *
@@ -339,24 +327,24 @@ toArray : function( _el )
  *
  * @return  Microbe
  */
-toggleClass : function ( _class, _el )
+.toggleClass ( _class, [ _el ] )
 ```
 
+
+**To String**
 ```
 /**
- * To String
- *
  * Methods returns the type of Microbe.
  *
  * @return  string
  */
-toString : function()
+.toString()
 ```
 
+
+**Unbind Events**
 ```
 /**
- * Unbind Events
- *
  * Methods binds an event to the HTMLElements of the current object or to the
  * given element.
  *
@@ -366,20 +354,20 @@ toString : function()
  *
  * @return  Microbe
  */
-unbind : function ( _event, _callback, _el )
+.unbind ( _event, _callback, [ _el ] )
 ```
 
+
+**http**
 ```
 /**
- * http
- *
  * 
  *
  * @package Microbe
  */
 http :
 
-then: function( _cb )
+.then( _cb )
 
-catch: function( _cb )
+.catch( _cb )
 ```
