@@ -1,4 +1,22 @@
 µ.js
+```
+/**
+ * Class Microbe
+ *
+ * Constructor.
+ * Either selects or creates an HTML element and wraps in into an Microbe instance.
+ * Usage:   µ('div#test')   ---> selection
+ *          µ('<div#test>') ---> creation
+ *
+ * @param   _selector   string or HTMLElement   HTML selector
+ * @param   _scope      HTMLElement             scope to look inside
+ * @param   _elements   HTMLElement(s)          elements to fill Microbe with (optional)
+ *
+ * @return  Microbe
+ */
+Microbe =  function( _selector, _scope, _elements )
+```
+
 
 ```
 /**
