@@ -1,4 +1,5 @@
-```/**
+```
+/**
  * µ constructor
  *
  * builds the µ object
@@ -60,8 +61,7 @@ attr : function ( _attribute, _value, _el)
  *
  * @param   _event      string          HTMLEvent
  * @param   _callback   function        callback function
- * @param   _el         HTMLELem```
- ent     element to modify```
+ * @param   _el         HTMLELement     element to modify
   (optional)
  *
  * @return  Microbe
@@ -116,9 +116,7 @@ css : function ( _property, _value, _el)
 /**
  * For each
  *
- * Methods iterates through all the elements an execute the function on each of```
-
- * them
+ * Methods iterates through all the elements an executes function on each of them
  *
  * @return  Array
  */
@@ -344,9 +342,7 @@ toString : function()
  *
  * @param   _event      string          HTMLEvent
  * @param   _callback   function        callback function
- * @param   _el         HTMLELem```
- ent     element to modify```
-  (optional)
+ * @param   _el         HTMLELement     element to modify(optional)
  *
  * @return  Microbe
  */
