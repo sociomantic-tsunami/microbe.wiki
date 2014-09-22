@@ -69,7 +69,7 @@
   @return  mixed ( Microbe or string or array of strings)
 
 ```
-.attr ( _attribute, [ _value, _el ] )
+.attr( _attribute, [ _value, _el ] )
 ```
 
 
@@ -88,7 +88,7 @@
   @return  Microbe
 
 ```
-.bind ( _event, _callback, [ _el ] )
+.bind( _event, _callback, [ _el ] )
 ```
 
 
@@ -116,7 +116,7 @@
   @return  Microbe
 
 ```
-.create ( _el )
+.create( _el )
 ```
 
 
@@ -133,7 +133,7 @@
   @return  mixed ( Microbe or string or array of strings)
  
 ```
-.css ( _property, [ _value, _el ] )
+.css( _property, [ _value, _el ] )
 ```
 
 
@@ -219,7 +219,7 @@
   @return  mixed ( Microbe or string or array of strings)
 
 ```
-.html ( [ _value, _el ] )
+.html( [ _value, _el ] )
 ```
 
 
@@ -261,7 +261,7 @@
   @return  Microbe
  
 ```
-.last ()
+.last()
 ```
 
 ```
@@ -333,7 +333,7 @@
   @return  mixed ( Microbe or string or array of strings)
 
 ```
-.text ( [ _value, _el ] )
+.text( [ _value, _el ] )
 ```
 
 
@@ -362,7 +362,7 @@
   @return  Microbe
 
 ```
-.toggleClass ( _class, [ _el ] )
+.toggleClass( _class, [ _el ] )
 ```
 
 
@@ -393,7 +393,7 @@
   @return  Microbe
 
 ```
-.unbind ( _event, _callback, [ _el ] )
+.unbind( _event, _callback, [ _el ] )
 ```
 
 
