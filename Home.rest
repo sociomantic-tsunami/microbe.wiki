@@ -1,275 +1,177 @@
-µ.js
+**µ.js**
 
-**Class Microbe**
+**Microbe Constructor**
+   Either selects or creates an HTML element and wraps in into an Microbe instance::
 
-  Constructor.
-  Either selects or creates an HTML element and wraps in into an Microbe instance.
-  Usage:   
-  µ('div#test')   ---> selection
-  µ('<div#test>') ---> creation
- 
-  @param   _selector   string or HTMLElement or array    HTML selector
+    µ('div#test')   ---> selection
+    µ('<div#test>') ---> creation
 
-  @param   _scope      string or HTMLElement             scope to look inside
+    @param   {Element or String} _selector           HTML selector
+    @param   {Element}           _scope              scope to look inside
+    @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
+    
+    @return  {Microbe}
 
-  @param   _elements   HTMLElement(s)                    elements to fill Microbe with (optional)
- 
-
-  @return  Microbe
-
-```
-µ( _selector, [ _scope, _elements ] )
-```
+    µ( _selector, [ _scope, _elements ] )
 
 
 **Add Class**
 
-  Method adds the given class from the current object or the given element.
- 
-  @param   _class      string       class to add
+    Adds the passed class to the current element(s)
+    @param   {String}            _class              class to add
 
-  @param   _el         HTMLELement  element to modify (optional)
+    @return  {Microbe}
 
- 
-  @return  Microbe
+    µ(  ).addClass( _class )
 
-```
-.addClass( _class, [ _el ] )
-```
 
 
 **Append Element**
 
+    appends an element or elements to the microbe.  if there is more than one target the next ones are cloned
 
-  @param  {[type]} _ele    [description]
+    @param   {Element Array or Microbe}  _el           element(s) to append
 
-  @param  {[type]} _parent [description]
+    @return  {Microbe}
 
+    µ(  ).append( _el )
 
-  @return {[type]}         [description]
-```
-.append( _el, [ _parent ] )
-```
 
 
 **Alter/Get Attribute**
 
-  Changes the attribute by writing the given property and value to the
-  supplied elements. (properties should be supplied in javascript format).
-  If the value is omitted, simply returns the current attribute value  of the
-  element.
+    Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
  
-  @param   _attribute  string           JS formatted CSS property
+    @param   {String}            _attribute          attribute name
+    @param   {String}            _value              attribute value (optional)
 
-  @param   _el         HTMLELement      element to modify (optional)
-
-  @param   _value      string           CSS value (optional)
-
- 
-  @return  mixed ( Microbe or string or array of strings)
-
-```
-.attr( _attribute, [ _value, _el ] )
-```
+    @return  {Microbe String or Array}
 
 
-**Bind Events**
-
-  Methods binds an event to the HTMLElements of the current object or to the
-  given element.
- 
-  @param   _event      string          HTMLEvent
-
-  @param   _callback   function        callback function
-
-  @param   _el         HTMLELement     element to modify (optional)
- 
-
-  @return  Microbe
-
-```
-.bind( _event, _callback, [ _el ] )
-```
+    µ(  ).attr( _attribute, [ _value ] )
 
 
 **Get Children**
 
-  gets an array or all the given element's children
+    gets an array of all the given elements children
  
-  @param  {[type]} _el [description]
+    @return {Array}                                  array of microbes
 
-
-  @return {[type]}     [description]
-
-```
-.children( [ _el ] )
-```
-
-
-**Create Element**
-
-  Method creates a Microbe from an element or a new element of the passed string, and
-  returns the Microbe
- 
-  @param   _el         HTMLELement     element to create
- 
-  @return  Microbe
-
-```
-.create( _el )
-```
+    µ(  ).children()
 
 
 **Alter/Get CSS**
 
-  Changes the CSS by writing the given property and value inline to the
-  supplied elements. (properties should be supplied in javascript format).
-  If the value is omitted, simply returns the current css value of the element.
+    Changes the CSS by writing the given property and value inline to the supplied elements. (properties should be supplied in javascript format).  If the value is omitted, simply returns the current css value of the element.
+
+    @param   {String}            _attribute          css property
+    @param   {String}            _value              css value (optional)
+  
+    @return  {Microbe String or Array}
  
-  @param   _property   string          CSS property
-  @param   _el         HTMLELement     element to modify (optional)
-  @param   _value      string          CSS value (optional)
- 
-  @return  mixed ( Microbe or string or array of strings)
- 
-```
-.css( _property, [ _value, _el ] )
-```
+    µ(  ).css( _property, [ _value ] )
 
 
-**For each**
 
-  Methods iterates through all the elements an executes function on each of them
- 
-  @return  Array
+**Each**
 
-```
-.each( _callback )
-```
+    iterates through all the elements an execute the function on each of them
+   
+    @param  {Function}           _callback           function to apply to each item
+    
+    @return {Array}
 
-
-**Get First Element**
-
-  Methods gets the first HTML Elements of the current object, and wrap it in
-  Microbe for chaining purpose.
-
- 
-  @return  Microbe
-
-```
-.first()
-```
+    µ(  ).each( _callback )
 
 
-**Get value**
+**First Element**
+  
+    Methods gets the first HTML Elements of the current object, and wrap it in Microbe.
+   
+    @return  {Microbe}
 
-  gets the element in the appropriate index
- 
-  @param  {element object or array} _el object to find the index of (optional)
-
-
-  @return {array}                       array of indexes
-
-```
-.get( index )
-```
+    µ(  ).first()
 
 
 **Get Parent Index**
 
-  gets the index of the item in it's parentNode's children array
- 
-  @param  {element object or array} _el object to find the index of (optional)
+    gets the index of the item in it's parentNode's children array
+   
+    @return {Array}                       array of indexes
 
-
-  @return {array}                       array of indexes
-
-```
-.getParentIndex( _el )
-```
+    µ(  ).getParentIndex()
 
 
 **Has Class**
 
+    Checks if the current object or the given element has the given class
+   
+    @param   {String}            _class              class to check
+    
+    @return  {Microbe}
 
-  Method checks if the current object or the given element has the given class
- 
-  @param   _class      string       class to check
-
-  @param   _el         HTMLELement  element to modify (optional)
-
- 
-  @return  Microbe
-
-```
-.hasClass( _class, [ _el ] )
-```
+    µ(  ).hasClass( _class )
 
 
 **Alter/Get inner HTML**
 
-  Changes the innerHtml to the supplied string.
-  If the value is omitted, simply returns the current inner html value of the element.
- 
-  @param   _value      string          html value (optional)
+    Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
+    
+    @param   {String}            _value              html value (optional)
+    
+    @return  {Microbe String or Array}
 
-  @param   _el         HTMLELement     element to modify (optional)
- 
-
-  @return  mixed ( Microbe or string or array of strings)
-
-```
-.html( [ _value, _el ] )
-```
+    µ(  ).html( [ _value ] )
 
 
 **Index of**
 
- @return {void}
+    returns the index of an element in this microbe
+    
+    @param {Element}             _el                 element to check 
+    
+    @return {Number}
 
-```
-.indexOf( _el )
-```
+    µ(  ).indexOf( _el )
+
 
 
 **Insert After**
 
-  Inserts the given element after each of the elements given (or passed through this).
-  if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
+    Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
+    
+    @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
+    
+    @param  {Object or String}   _elAfter            element to insert
+    
+    @return {Microbe}
  
-  @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
+    µ(  ).insertAfter( _elAfter )
+
+
+**Last Element**
+
+    Gets the last HTML Elements of the current object, and wrap it in Microbe.
+  
+    @return  {Microbe}
  
-
-  @param  {object or string} _elAfter element to insert
-
-  @param  {object} _el      element to insert after (optional)
- 
-
-  @return Microbe
- 
-```
-.insertAfter( _elAfter, [ _el ] )
-```
+    µ(  ).last()
 
 
-**Get Last Element**
 
-  Methods gets the last HTML Elements of the current object, and wrap it in
-  Microbe for chaining purpose.
- 
+**Map**
 
-  @return  Microbe
- 
-```
-.last()
-```
+    native map function
 
-```
-.map( callback )
-```
+    @param  {Function}           callback            function to apply to all element
+    
+    @return {Array}                                  array of callback returns  
+
+    µ(  ).map( callback )
 
 
-**Get Parent**
+
+**Parent**
 
   sets all elements in µ to their parent nodes
  
