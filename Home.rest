@@ -1,6 +1,7 @@
 **µ.js**
 
 **Microbe Constructor**
+
    Either selects or creates an HTML element and wraps in into an Microbe instance::
 
     µ('div#test')   ---> selection
