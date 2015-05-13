@@ -2,7 +2,7 @@
 
 **Microbe Constructor**
 
-.. code:: javascript
+.. code
 
     Either selects or creates an HTML element and wraps in into an Microbe instance
 
