@@ -2,7 +2,7 @@
 
 **Microbe Constructor**
 
-Either selects or creates an HTML element and wraps it into a Microbe instance
+Either selects or creates an HTML element and wraps it into a Microbe instance.
 
 .. code:: javascript
 
@@ -20,7 +20,7 @@ Either selects or creates an HTML element and wraps it into a Microbe instance
 
 **addClass**
 
-Adds the passed class to the current element(s)
+Adds the passed class to the current element(s).
 
 .. code:: javascript
 
@@ -34,7 +34,7 @@ Adds the passed class to the current element(s)
 
 **append**
 
-Appends an element or elements to the microbe.  if there is more than one target the next ones are cloned
+Appends an element or elements to the Microbe.  If there is more than one target the next ones are cloned.
 
 .. code:: javascript
 
