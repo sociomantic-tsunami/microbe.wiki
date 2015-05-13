@@ -287,9 +287,11 @@ Checks if the passed object is an array
 
 .. code:: javascript
 
-    @param {Object}
-
-    @return {Boolean}
+    /**
+      * @param {Object}
+      *
+      * @return {Boolean}
+      */
 
     µ.isArray( prop )
 
