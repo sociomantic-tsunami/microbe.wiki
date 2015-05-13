@@ -6,7 +6,8 @@ Either selects or creates an HTML element and wraps in into an Microbe instance
 
 .. code:: javascript
 
-    /** µ('div#test')   ---> selection
+    /** 
+      * µ('div#test')   ---> selection
 
       * µ('<div#test>') ---> creation
 
