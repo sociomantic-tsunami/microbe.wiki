@@ -2,7 +2,7 @@
 
 **Microbe Constructor**
 
-::
+.. code:: javascript
 
     Either selects or creates an HTML element and wraps in into an Microbe instance
 
@@ -22,7 +22,7 @@
 
 **Add Class**
 
-::
+.. code:: javascript
 
     Adds the passed class to the current element(s)
 
@@ -34,7 +34,7 @@
 
 **Append Element**
 
-::
+.. code:: javascript
 
     appends an element or elements to the microbe.  if there is more than one target the next ones are cloned
 
@@ -46,7 +46,7 @@
 
 **Attribute**
 
-::
+.. code:: javascript
 
     Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
 
@@ -61,7 +61,7 @@
 
 **Get Children**
 
-::
+.. code:: javascript
 
     gets an array of all the given elements children
 
@@ -71,7 +71,7 @@
 
 **CSS**
 
-::
+.. code:: javascript
 
     Changes the CSS by writing the given property and value inline to the supplied elements. (properties should be supplied in javascript format).  If the value is omitted, simply returns the current css value of the element.
 
@@ -85,7 +85,7 @@
 
 **Each**
 
-::
+.. code:: javascript
 
     iterates through all the elements an execute the function on each of them
 
@@ -97,7 +97,7 @@
 
 **First Element**
 
-::
+.. code:: javascript
 
     Methods gets the first HTML Elements of the current object, and wrap it in Microbe.
 
@@ -107,7 +107,7 @@
 
 **Get Parent Index**
 
-::
+.. code:: javascript
 
     gets the index of the item in it's parentNode's children array
 
@@ -117,7 +117,7 @@
 
 **Has Class**
 
-::
+.. code:: javascript
 
     Checks if the current object or the given element has the given class
 
@@ -129,7 +129,7 @@
 
 **HTML**
 
-::
+.. code:: javascript
 
     Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
 
@@ -141,7 +141,7 @@
 
 **Index of**
 
-::
+.. code:: javascript
 
     returns the index of an element in this microbe
 
@@ -153,7 +153,7 @@
 
 **Insert After**
 
-::
+.. code:: javascript
 
     Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
 
@@ -167,7 +167,7 @@
 
 **Last Element**
 
-::
+.. code:: javascript
 
     Gets the last HTML Elements of the current object, and wrap it in Microbe.
 
@@ -177,7 +177,7 @@
 
 **Map**
 
-::
+.. code:: javascript
 
     native map function
 
@@ -189,7 +189,7 @@
 
 **Parent**
 
-::
+.. code:: javascript
 
     sets all elements in µ to their parent nodes
 
@@ -199,7 +199,7 @@
 
 **Push element**
 
-::
+.. code:: javascript
 
     adds a new element to a microbe
 
@@ -211,7 +211,7 @@
 
 **Remove Element**
 
-::
+.. code:: javascript
 
     removes an element or elements from the dom
 
@@ -221,7 +221,7 @@
 
 **Remove Class**
 
-::
+.. code:: javascript
 
     Method removes the given class from the current object or the given element.
 
@@ -233,7 +233,7 @@
 
 **Selector**
 
-::
+.. code:: javascript
 
     returns the css selector from an element
 
@@ -243,7 +243,7 @@
 
 **Splice**
 
-::
+.. code:: javascript
 
     native splice wrapped in a microbe
      
@@ -253,7 +253,7 @@
 
 **Text**
 
-::
+.. code:: javascript
 
     Changes the inner text to the supplied string. If the value is omitted, simply returns the current inner html value of the element.
 
@@ -265,7 +265,7 @@
 
 **Toggle Class**
 
-::
+.. code:: javascript
 
     Methods calls removeClass on the current object.
 
@@ -277,7 +277,7 @@
 
 **Extend**
 
-::
+.. code:: javascript
 
     extends a microbe, object, or array with as many objects or arrays as are passed
 
@@ -288,7 +288,7 @@
     µ(  ).extend( obj1, [ obj2, obj3, ... ] )
 
 **Merge**
-::
+.. code:: javascript
 
     combines microbes or array elements.
 
@@ -303,7 +303,7 @@
 
 **Capitalize String**
 
-::
+.. code:: javascript
 
     capitalizes every word in a string or an array of strings and returns the type that it was given
 
@@ -317,7 +317,7 @@
 
 **Identify**
 
-::
+.. code:: javascript
 
     returns itself if a value needs to be executed
 
@@ -329,7 +329,7 @@
 
 **nothing happens**
 
-::
+.. code:: javascript
 
     https://en.wikipedia.org/wiki/Xyzzy_(computing)
 
@@ -341,7 +341,7 @@
 
 **isArray**
 
-::
+.. code:: javascript
 
     checks if the passed object is an array
 
@@ -353,7 +353,7 @@
 
 **isEmpty**
 
-::
+.. code:: javascript
 
     checks if the passed object is empty
 
@@ -365,7 +365,7 @@
 
 **isFunction**
 
-::
+.. code:: javascript
 
     checks if the passed parameter is a function
 
@@ -377,7 +377,7 @@
 
 **isUndefined**
 
-::
+.. code:: javascript
 
     @param  {String}                obj                 property
 
@@ -389,7 +389,7 @@
 
 **isWindow**
 
-::
+.. code:: javascript
 
     checks if the passed parameter equals window
 
@@ -401,7 +401,7 @@
 
 **To String**
 
-::
+.. code:: javascript
 
     Methods returns the type of Microbe.
 
@@ -412,7 +412,7 @@
 
 **To array**
 
-::
+.. code:: javascript
 
     Methods returns all the elements in an array.
 
@@ -423,7 +423,7 @@
 
 **Type of**
 
-::
+.. code:: javascript
 
     returns the type of the parameter passed to it
 
@@ -435,7 +435,7 @@
 
 **Ready**
 
-::
+.. code:: javascript
 
     sets a function to run on window load
 
@@ -446,7 +446,7 @@
     µ.ready( _cb )
 
 **Emit event**
-::
+.. code:: javascript
 
     emits a custom event to the HTMLElements of the current object
 
@@ -464,7 +464,7 @@
 
 **Bind Events**
 
-::
+.. code:: javascript
 
     Binds an event to the HTMLElements of the current object or to the given element.
 
@@ -478,7 +478,7 @@
 
 **Unbind Events**
 
-::
+.. code:: javascript
 
     unbinds an event.  If no event is supplied it will unbind all events
 
@@ -494,7 +494,7 @@
 
 **Get data**
 
-::
+.. code:: javascript
 
     gets the saved value from each element in the microbe in an array
      
@@ -506,7 +506,7 @@
 
 **Observe**
 
-::
+.. code:: javascript
 
     applies a function to an element if it is changed from within microbe
      
@@ -522,7 +522,7 @@
 
 **Observe Once**
 
-::
+.. code:: javascript
 
     applies a function to an element if it is changed from within µ (once)
      
@@ -536,7 +536,7 @@
 
 **Set data**
 
-::
+.. code:: javascript
 
     sets the value to the data object in the each element in the microbe 
      
@@ -550,7 +550,7 @@
 
 **Stop observing**
 
-::
+.. code:: javascript
 
     stops watching the data changes of a microbe
      
@@ -561,7 +561,7 @@
     µ(  ).unobserve( _prop )
 
 **http**
-::
+.. code:: javascript
 
     @param {Object}             _parameters          http parameters. possible properties                                         
                                                      method, url, data, user, password, headers, async
