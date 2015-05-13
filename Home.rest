@@ -13,6 +13,7 @@ Either selects or creates an HTML element and wraps it into a Microbe instance.
       * @param   {Element or String} _selector           HTML selector
       * @param   {Element}           _scope              scope to look inside
       * @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
+      *
       * @return  {Microbe}
       */
 
