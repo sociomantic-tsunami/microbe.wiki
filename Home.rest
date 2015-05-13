@@ -418,6 +418,7 @@ Applies a function to an element if it is changed from within microbe
       * @param  {Function}           function            function to apply
       * @param  {String}             _prop               property to observe
       * @param  {Boolean}            _once               bool to trigger auto unobserve
+      *
       * @return {Microbe}
       */
 
@@ -432,6 +433,7 @@ Applies a function to an element if it is changed from within µ (once)
     /**
      * @param  {Function}           func                function to apply
      * @param  {String}             _prop               property to observe
+     *
      * @return {Microbe}
      */
 
