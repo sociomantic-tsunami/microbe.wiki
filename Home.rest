@@ -9,6 +9,7 @@ Either selects or creates an HTML element and wraps in into an Microbe instance
     /** 
       * µ('div#test')   ---> selection
       * µ('<div#test>') ---> creation
+      *
       * @param   {Element or String} _selector           HTML selector
       * @param   {Element}           _scope              scope to look inside
       * @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
@@ -19,40 +20,44 @@ Either selects or creates an HTML element and wraps in into an Microbe instance
 
 **Add Class**
 
+Adds the passed class to the current element(s)
+
 .. code:: javascript
 
-    Adds the passed class to the current element(s)
-
-    @param   {String}            _class              class to add
-
-    @return  {Microbe}
+    /**
+      * @param   {String}            _class              class to add
+      *
+      * @return  {Microbe}
+      */
 
     µ(  ).addClass( _class )
 
 **Append Element**
 
+appends an element or elements to the microbe.  if there is more than one target the next ones are cloned
+
 .. code:: javascript
 
-    appends an element or elements to the microbe.  if there is more than one target the next ones are cloned
-
-    @param   {Element Array or Microbe}  _el           element(s) to append
-
-    @return  {Microbe}
+    /**
+      * @param   {Element Array or Microbe}  _el           element(s) to append
+      *
+      * @return  {Microbe}
+      */
 
     µ(  ).append( _el )
 
 **Attribute**
 
-.. code:: javascript
-
     Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
 
-    @param   {String}            _attribute          attribute name
+.. code:: javascript
 
-    @param   {String}            _value              attribute value (optional)
-
-    @return  {Microbe or Array}
-
+    /**
+      * @param   {String}            _attribute          attribute name
+      * @param   {String}            _value              attribute value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
 
     µ(  ).attr( _attribute, [ _value ] )
 
@@ -68,151 +73,174 @@ Either selects or creates an HTML element and wraps in into an Microbe instance
 
 **CSS**
 
-.. code:: javascript
-
     Changes the CSS by writing the given property and value inline to the supplied elements. (properties should be supplied in javascript format).  If the value is omitted, simply returns the current css value of the element.
 
-    @param   {String}            _attribute          css property
+.. code:: javascript
 
-    @param   {String}            _value              css value (optional)
-
-    @return  {Microbe or Array}
+    /** 
+      * @param   {String}            _attribute          css property
+      * @param   {String}            _value              css value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
 
     µ(  ).css( _property, [ _value ] )
 
 **Each**
 
-.. code:: javascript
-
     iterates through all the elements an execute the function on each of them
 
-    @param  {Function}           _callback           function to apply to each item
+.. code:: javascript
 
-    @return {Array}
+    /**
+      * @param  {Function}           _callback           function to apply to each item
+      * 
+      * @return {Array}
+      */
 
     µ(  ).each( _callback )
 
 **First Element**
 
-.. code:: javascript
-
     Methods gets the first HTML Elements of the current object, and wrap it in Microbe.
 
-    @return  {Microbe}
+.. code:: javascript
+
+    /**
+      * @return  {Microbe}
+      */
 
     µ(  ).first()
 
 **Get Parent Index**
 
-.. code:: javascript
-
     gets the index of the item in it's parentNode's children array
 
-    @return {Array}                       array of indexes
+.. code:: javascript
+
+    /**
+      * @return {Array}                       array of indexes
+      */
 
     µ(  ).getParentIndex()
 
 **Has Class**
 
-.. code:: javascript
-
     Checks if the current object or the given element has the given class
 
-    @param   {String}            _class              class to check
+.. code:: javascript
 
-    @return  {Microbe}
+    /**
+      * @param   {String}            _class              class to check
+      * 
+      * @return  {Microbe}
+      */
 
     µ(  ).hasClass( _class )
 
 **HTML**
 
-.. code:: javascript
-
     Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
 
-    @param   {String}            _value              html value (optional)
+.. code:: javascript
 
-    @return  {Microbe or Array}
+    /** 
+      * @param   {String}            _value              html value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
 
     µ(  ).html( [ _value ] )
 
 **Index of**
 
-.. code:: javascript
-
     returns the index of an element in this microbe
 
-    @param {Element}             _el                 element to check 
+.. code:: javascript
 
-    @return {Number}
+    /**
+      * @param {Element}             _el                 element to check 
+      * 
+      * @return {Number}
+      */
 
     µ(  ).indexOf( _el )
 
 **Insert After**
 
-.. code:: javascript
-
     Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
 
-    @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
+.. code:: javascript
 
-    @param  {Object or String}   _elAfter            element to insert
-
-    @return {Microbe}
+    /**
+      * @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
+      * 
+      * @param  {Object or String}   _elAfter            element to insert
+      * 
+      * @return {Microbe}
+      */
 
     µ(  ).insertAfter( _elAfter )
 
 **Last Element**
 
-.. code:: javascript
-
     Gets the last HTML Elements of the current object, and wrap it in Microbe.
 
-    @return  {Microbe}
+.. code:: javascript
+
+    /**
+      * @return  {Microbe}
+      */
 
     µ(  ).last()
 
 **Map**
 
-.. code:: javascript
-
     native map function
 
-    @param  {Function}           callback            function to apply to all element
+.. code:: javascript
 
-    @return {Array}                                  array of callback returns  
+    /**
+      * @param  {Function}           callback            function to apply to all element
+      * 
+      * @return {Array}                                  array of callback returns  
+      */
 
     µ(  ).map( callback )
 
 **Parent**
 
-.. code:: javascript
-
     sets all elements in µ to their parent nodes
 
-    @return {Microbe}
+.. code:: javascript
+
+    /**
+      * @return {Microbe}
+      */
 
     µ(  ).parent()
 
 **Push element**
 
-.. code:: javascript
-
     adds a new element to a microbe
 
-    @param  {Element}            _el                 element to add
-     
-    @return {Microbe}                            
+.. code:: javascript
+
+    /**
+      * @param  {Element}            _el                 element to add
+      *      
+      * @return {Microbe}                            
+      */ 
 
     µ( ).push( element )
 
 **Remove Element**
 
-.. code:: javascript
-
     removes an element or elements from the dom
 
-    @return {Microbe}
+    /** 
+      * @return {Microbe}
+      */ 
 
     µ(  ).remove()
 
