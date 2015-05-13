@@ -288,6 +288,7 @@
     µ(  ).extend( obj1, [ obj2, obj3, ... ] )
 
 **Merge**
+
 .. code:: javascript
 
     combines microbes or array elements.
