@@ -2,11 +2,10 @@
 
 **Microbe Constructor**
 
-.. code
+Either selects or creates an HTML element and wraps in into an Microbe instance
 
-    Either selects or creates an HTML element and wraps in into an Microbe instance
-
-    µ('div#test')   ---> selection
+@
+   µ('div#test')   ---> selection
 
     µ('<div#test>') ---> creation
 
@@ -17,6 +16,7 @@
     @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
         
     @return  {Microbe}
+@
 
 .. code:: javascript
 
