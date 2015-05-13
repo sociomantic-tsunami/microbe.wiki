@@ -447,6 +447,7 @@
     µ.ready( _cb )
 
 **Emit event**
+
 .. code:: javascript
 
     emits a custom event to the HTMLElements of the current object
