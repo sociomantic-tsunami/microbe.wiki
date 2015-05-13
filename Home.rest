@@ -514,6 +514,8 @@ Sets a function to run on window load
 
 Removes an element or elements from the DOM
 
+.. code:: javascript
+
     /** 
       * @return {Microbe}
       */ 
