@@ -6,18 +6,18 @@ Either selects or creates an HTML element and wraps in into an Microbe instance
 
 .. code:: javascript
 
-/** µ('div#test')   ---> selection
+    /** µ('div#test')   ---> selection
 
-  * µ('<div#test>') ---> creation
+      * µ('<div#test>') ---> creation
 
-  * @param   {Element or String} _selector           HTML selector
+      * @param   {Element or String} _selector           HTML selector
 
-  * @param   {Element}           _scope              scope to look inside
+      * @param   {Element}           _scope              scope to look inside
 
-  * @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
+      * @param   {Element or Array}  _elements           elements to fill Microbe with (optional)
 
-  * @return  {Microbe}
-  */
+      * @return  {Microbe}
+      */
 
     µ( _selector, [ _scope, _elements ] )
 
