@@ -2,7 +2,7 @@
 
 **Microbe Constructor**
 
-..code:: javascript
+.. code:: javascript
 
     Either selects or creates an HTML element and wraps in into an Microbe instance
 
@@ -18,7 +18,7 @@
         
     @return  {Microbe}
 
-..code:: javascript
+.. code:: javascript
 
     µ( _selector, [ _scope, _elements ] )
 
