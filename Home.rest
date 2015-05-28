@@ -17,7 +17,7 @@ Either selects or creates an HTML element and wraps it into a Microbe instance.
       * @return  {Microbe}
       */
 
-    µ( _selector, [ _scope, _elements ] )
+    µ( _selector, [ _scope, _elements ] );
 
 **addClass**
 
@@ -31,7 +31,7 @@ Adds the passed class to the current element(s).
       * @return  {Microbe}
       */
 
-    µ(  ).addClass( _class )
+    µ( _selector ).addClass( _class );
 
 **append**
 
@@ -45,7 +45,7 @@ Appends an element or elements to the Microbe.  If there is more than one target
       * @return  {Microbe}
       */
 
-    µ(  ).append( _el )
+    µ( _selector ).append( _el );
 
 **attr**
 
@@ -60,7 +60,7 @@ Changes the attribute by writing the given property and value to the supplied el
       * @return  {Microbe or Array}
       */
 
-    µ(  ).attr( _attribute, [ _value ] )
+    µ( _selector ).attr( _attribute, [ _value ] );
 
 **capitalise**
 **capitalize**
@@ -75,9 +75,9 @@ Capitalizes every word in a string or an array of strings and returns the type t
       * @return {String or Array}                            capitalized string(s)
       */
      
-        µ.capitalize( _strings )
+        µ.capitalize( _strings );
 
-        µ.capitalise( _strings )
+        µ.capitalise( _strings );
 
 **children**
 
@@ -89,7 +89,7 @@ Gets an array of all the given elements children
       * @return {Array}                                  array of microbes
       */ 
 
-    µ(  ).children()
+    µ( _selector ).children();
 
 **css**
 
@@ -104,7 +104,7 @@ Changes the CSS by writing the given property and value inline to the supplied e
       * @return  {Microbe or Array}
       */
 
-    µ(  ).css( _property, [ _value ] )
+    µ( _selector ).css( _property, [ _value ] );
 
 **each**
 
@@ -118,7 +118,7 @@ Iterates through all the elements an execute the function on each of them
       * @return {Array}
       */
 
-    µ(  ).each( _callback )
+    µ( _selector ).each( _callback );
 
 **emit**
 
@@ -136,7 +136,7 @@ Emits a custom event to the HTMLElements of the current object
       * @return  {Microbe}
       */
 
-    µ(  ).emit( _event, _data, [ _bubbles, _cancelable ] )
+    µ( _selector ).emit( _event, _data, [ _bubbles, _cancelable ] );
 
 **extend**
 
@@ -148,9 +148,9 @@ Extends a microbe, object, or array with as many objects or arrays as are passed
       * @return {Object}
       */
 
-    µ.extend( obj1, obj2, [ obj3, ... ] )
+    µ.extend( obj1, obj2, [ obj3, ... ] );
 
-    µ(  ).extend( obj1, [ obj2, obj3, ... ] )
+    µ( _selector ).extend( obj1, [ obj2, obj3, ... ] );
 
 **first**
 
@@ -162,7 +162,7 @@ Gets the first HTML Element of the current object, and wraps it in Microbe.
       * @return  {Microbe}
       */
 
-    µ(  ).first()
+    µ( _selector ).first();
 
 **get**
 
@@ -176,7 +176,7 @@ Gets the saved value from each element in the microbe in an array
      * @return {Array}                                  array of values
      */
 
-    µ(  ).get( prop )
+    µ( _selector ).get( prop );
 
 **getParentIndex**
 
@@ -188,7 +188,7 @@ Gets the index of the item in it's parentNode's children array
       * @return {Array}                       array of indexes
       */
 
-    µ(  ).getParentIndex()
+    µ( _selector ).getParentIndex();
 
 **hasClass**
 
@@ -202,7 +202,7 @@ Checks if the current object or the given element has the given class
       * @return  {Microbe}
       */
 
-    µ(  ).hasClass( _class )
+    µ( _selector ).hasClass( _class );
 
 **html**
 
@@ -216,7 +216,7 @@ Changes the innerHtml to the supplied string.  If the value is omitted, simply r
       * @return  {Microbe or Array}
       */
 
-    µ(  ).html( [ _value ] )
+    µ( _selector ).html( [ _value ] );
 
 **http**
 
@@ -229,14 +229,11 @@ Changes the innerHtml to the supplied string.  If the value is omitted, simply r
      * @param {Function}           _cbCatch             function to call on error
      */
 
-    µ.http( _parameters )
+    µ.http( _parameters ).then( _cb ).catch( _cb );;
     
-    µ.http.get( _url )
+    µ.http.get( _url ).then( _cb ).catch( _cb );;
 
-    µ.http.post( _url, _data )
-                              .then( _cb )
-
-                              .catch( _cb )
+    µ.http.post( _url, _data ).then( _cb ).catch( _cb );
 
 **identify**
 
@@ -250,7 +247,7 @@ Returns itself if a value needs to be executed
       * @return {value}
       */
 
-    µ.identify( value )
+    µ.identify( value );
 
 **indexOf**
 
@@ -264,7 +261,7 @@ Returns the index of an element in this microbe
       * @return {Number}
       */
 
-    µ(  ).indexOf( _el )
+    µ( _selector ).indexOf( _el );
 
 **insertAfter**
 
@@ -280,7 +277,7 @@ Inserts the given element after each of the elements given (or passed through th
       * @return {Microbe}
       */
 
-    µ(  ).insertAfter( _elAfter )
+    µ( _selector ).insertAfter( _elAfter );
 
 **isArray**
 
@@ -294,7 +291,7 @@ Checks if the passed object is an array
       * @return {Boolean}
       */
 
-    µ.isArray( prop )
+    µ.isArray( prop );
 
 **isEmpty**
 
@@ -308,7 +305,7 @@ Checks if the passed object is empty
       * @return {Boolean}                                    empty or not
       */
 
-    µ.isEmpty( obj )
+    µ.isEmpty( obj );
 
 **isFunction**
 
@@ -322,7 +319,7 @@ Checks if the passed parameter is a function
       * @return {Boolean}                                    function or not
       */
 
-    µ.isFunction( obj )
+    µ.isFunction( obj );
 
 **isUndefined**
 
@@ -335,7 +332,7 @@ Checks if the passed parameter is a function
       * @return {Boolean}                                    obj in parent
       */
 
-    µ.isUndefined( obj, parent )
+    µ.isUndefined( obj, parent );
 
 **isWindow**
 
@@ -349,7 +346,7 @@ Checks if the passed parameter equals window
       * @return {Boolean}                                    isWindow or not
       */
 
-    µ.isWindow( obj )
+    µ.isWindow( obj );
 
 
 **last**
@@ -362,7 +359,7 @@ Gets the last HTML Element of the current object, and wraps it in Microbe.
       * @return  {Microbe}
       */
 
-    µ(  ).last()
+    µ( _selector ).last();
 
 **map**
 
@@ -376,7 +373,7 @@ Native map function
       * @return {Array}                                  array of callback returns  
       */
 
-    µ(  ).map( callback )
+    µ( _selector ).map( callback );
 
 **merge**
 
@@ -391,9 +388,9 @@ Combines microbes or array elements.
       * @return {Object or Array}                            combined arr or obj (based off first)
       */
      
-    µ.merge( _obj, _obj2 )
+    µ.merge( _obj, _obj2 );
 
-    µ(  ).merge( _obj )
+    µ( _selector ).merge( _obj );
 
 **noop**
 
@@ -405,7 +402,7 @@ https://en.wikipedia.org/wiki/Xyzzy_(computing)
       * @return {void}
       */
      
-    µ.noop()
+    µ.noop();
 
     µ.xyzzy();
 
@@ -423,7 +420,7 @@ Applies a function to an element if it is changed from within microbe
       * @return {Microbe}
       */
 
-    µ(  ).observe( prop, func, [ _once ] )
+    µ( _selector ).observe( prop, func, [ _once ] );
 
 **Observe Once**
 
@@ -438,7 +435,7 @@ Applies a function to an element if it is changed from within µ (once)
      * @return {Microbe}
      */
 
-    µ(  ).observeOnce( func, _prop )
+    µ( _selector ).observeOnce( func, _prop );
 
 **off**
 
@@ -454,7 +451,7 @@ Unbinds an event.  If no event is supplied it will unbind all events
      * @return  {Microbe}
      */
 
-    µ(  ).off = function( [ _event, _callback ] )
+    µ( _selector ).off = function( [ _event, _callback ] );
 
 **on**
 
@@ -469,7 +466,7 @@ Binds an event to the HTMLElements of the current object or to the given element
       * @return  {Microbe}
       */
 
-    µ(  ).on( _event, _callback )
+    µ( _selector ).on( _event, _callback );
 
 **parent**
 
@@ -481,7 +478,7 @@ Sets all elements in µ to their parent nodes
       * @return {Microbe}
       */
 
-    µ(  ).parent()
+    µ( _selector ).parent();
 
 **push**
 
@@ -495,7 +492,7 @@ Adds a new element to a microbe
       * @return {Microbe}                            
       */ 
 
-    µ( ).push( element )
+    µ( _selector ).push( element );
 
 **ready**
 
@@ -509,7 +506,7 @@ Sets a function to run on window load
       * @return  {void}
       */
      
-    µ.ready( _cb )
+    µ.ready( _cb );
 
 **remove**
 
@@ -521,7 +518,7 @@ Removes an element or elements from the DOM
       * @return {Microbe}
       */ 
 
-    µ(  ).remove()
+    µ( _selector ).remove();
 
 **removeClass**
 
@@ -535,7 +532,7 @@ Method removes the given class from the current object or the given element.
       * @return  {Microbe}
       */
 
-    µ(  ).removeClass( _class )
+    µ( _selector ).removeClass( _class );
 
 **selector**
 
@@ -547,7 +544,7 @@ Returns the CSS selector for a microbe.
       * @return {String}                                  combined selectors
       */
 
-    µ(  ).selector()
+    µ( _selector ).selector();
 
 **set**
 
@@ -562,7 +559,7 @@ Sets the value to the data object in the each element in the microbe
      * @return {Microbe}
      */
 
-    µ(  ).set( prop, value )
+    µ( _selector ).set( prop, value );
 
 **splice**
 
@@ -574,7 +571,7 @@ Native splice wrapped in a microbe
       * @return {Microbe}                                  
       */ 
 
-    µ(  ).splice( _start, _end )
+    µ( _selector ).splice( _start, _end );
 
 **text**
 
@@ -588,7 +585,7 @@ Changes the inner text to the supplied string. If the value is omitted, simply r
       * @return  {Microbe or Array}
       */
 
-    µ(  ).text( [ _value ] )
+    µ( _selector ).text( [ _value ] );
 
 **toggleClass**
 
@@ -602,7 +599,7 @@ Removes the class if the elements have it, and adds it if they don't
       * @return  {Microbe}
       */
 
-    µ(  ).toggleClass( _class )
+    µ( _selector ).toggleClass( _class );
 
 **toString**
 
@@ -614,8 +611,8 @@ Returns the type of Microbe.
       * @return  {String}
       */
 
-    µ.toString()
-    µ(  ).toString()
+    µ.toString();
+    µ( _selector ).toString();
 
 **toArray**
 
@@ -627,8 +624,8 @@ Returns all the elements in an array.
       * @return  {Array}
       */
 
-    µ.toArray( obj )
-    µ(  ).toArray()
+    µ.toArray( obj );
+    µ( _selector ).toArray();
 
 **typeOf**
 
@@ -642,7 +639,7 @@ Returns the type of the parameter passed to it
       * @return {String}                                     typeof obj
       */
 
-    µ.type( obj )
+    µ.type( obj );
 
 **unobserve**
 
@@ -656,4 +653,4 @@ Stops watching the data changes of a microbe
      * @return  {Microbe}
      */
 
-    µ(  ).unobserve( _prop )
+    µ( _selector ).unobserve( _prop );
