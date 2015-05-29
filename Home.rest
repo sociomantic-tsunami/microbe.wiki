@@ -152,6 +152,37 @@ Extends a microbe, object, or array with as many objects or arrays as are passed
 
     µ( _selector ).extend( obj1, [ obj2, obj3, ... ] );
 
+
+**filter**
+
+Filters a microbe by the given given selector string
+
+.. code:: javascript
+
+    /**
+     * @param  {String}             filter            selector to filter by
+     *
+     * @return {Microbe}
+     */
+
+    µ( _selector ).filter( filter );
+
+
+**find**
+
+Finds a child element with the given selector inside the scope of the current microbe
+
+.. code:: javascript
+
+    /**
+     * @param  {String}             selector            selector to search for
+     *
+     * @return {Microbe}
+     */
+
+    µ( _selector ).find( selector );
+
+
 **first**
 
 Gets the first HTML Element of the current object, and wraps it in Microbe.
