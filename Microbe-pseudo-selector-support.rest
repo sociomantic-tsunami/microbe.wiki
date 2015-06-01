@@ -79,7 +79,7 @@ full usage descriptions are after the quick reference list
 .. code:: javascript
 
     /** 
-      * Select elements that contain the given text
+      * Select elements that contain the given text (case insensitive)
       */
 
     µ( 'div:contains(moon)' );
