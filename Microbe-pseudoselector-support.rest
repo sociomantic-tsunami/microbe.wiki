@@ -1,4 +1,4 @@
-Microbe pseudoselector support
+Microbe pseudo selector support
 ==============================
 
 **:checked**
@@ -6,10 +6,21 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects checked elements
+      * Selects checked elements
       */
 
     µ( 'input:checked' );
+
+
+**:contains(text)**
+
+.. code:: javascript
+
+    /** 
+      * Select elements that contain the given text
+      */
+
+    µ( 'div:contains(moon)' );
 
 
 **:disabled**
@@ -17,10 +28,21 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects disabled elements
+      * Selects disabled elements
       */
 
     µ( 'input:disabled' );
+
+
+**:empty**
+
+.. code:: javascript
+
+    /** 
+      * Selects elements which contain no text and no child elements. e.g. <p></p>
+      */
+
+    µ( 'div:empty' );
 
 
 **:enabled**
@@ -28,10 +50,37 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects enabled elements
+      * Selects enabled elements
       */
 
     µ( 'input:enabled' );
+
+
+**:even**
+
+.. code:: javascript
+
+    /** 
+      * Matches the even numbered instances of the already matched set. This is different than 
+      * :nth-child(2n) which will only select if the selector matches and it's even. With :even, 
+      * the selector matches, then it takes the even ones, regardless of child position.
+      */
+
+    µ( 'input:even' );
+
+
+**:first**
+
+.. code:: javascript
+
+    /** 
+      * Matches the first instance of the already matched set. This is different than 
+      * :nth-child(1) which will only select if the selector matches and it's the first child. 
+      * With :first, the selector matches, then it takes the first one it finds regardless 
+      * of child position.
+      */
+
+    µ( 'input:first' );
 
 
 **:first-child**
@@ -39,10 +88,21 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects the first element within a parent
+      * Selects the first element within a parent
       */
 
     µ( 'div:first-child' );
+
+
+**:first-of-type**
+
+.. code:: javascript
+
+    /** 
+      * Selects the first element of this type within any parent
+      */
+
+    µ( 'div img:first-of-type' );
 
 
 **:focus**
@@ -50,10 +110,32 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects the current focus of the keyboard
+      * Selects the current focus of the keyboard
       */
 
     µ( 'input:focus' );
+
+
+**:gt(X)**
+
+.. code:: javascript
+
+    /** 
+      * The same as :nth-child(n+X), as in it selects everything except the "first (X-1) elements"
+      */
+
+    µ( 'a:gt(2)' );
+
+
+**:has(selector)**
+
+.. code:: javascript
+
+    /** 
+      * Select elements that have a descendant of a certain selector before matching
+      */
+
+    µ( 'div:has(.input)' );
 
 
 **:indeterminate**
@@ -61,11 +143,25 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects elements that are neither enabled nor disabled.  This is normally
-      *  caused by page load, before any user interaction
+      * Selects elements that are neither enabled nor disabled.  This is normally
+      * caused by page load, before any user interaction
       */
 
     µ( 'input:indeterminate' );
+
+
+**:last**
+
+.. code:: javascript
+
+    /** 
+      * Matches the last instance of the already matched set. This is different than 
+      * :nth-last-child(1) which will only select if the selector matches and it's the 
+      * last child. With :last, the selector matches, then it takes the last one it finds 
+      * regardless of child position.
+      */
+
+    µ( 'input:last' );
 
 
 **:last-child**
@@ -73,10 +169,21 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects the last element within a parent
+      * Selects the last element within a parent
       */
 
     µ( 'div:last-child' );
+
+
+**:last-of-type**
+
+.. code:: javascript
+
+    /** 
+      * Selects the last element of this type within any parent
+      */
+
+    µ( 'div img:last-of-type' );
 
 
 **:link**
@@ -90,14 +197,127 @@ Microbe pseudoselector support
     µ( 'a:link' );
 
 
+**:lt(X)**
+
+.. code:: javascript
+
+    /** 
+      * The same as :nth-child(-n+X), as in it selects the "first X elements"
+      */
+
+    µ( 'a:lt(2)' );
+
+
+**:not(S)**
+
+.. code:: javascript
+
+    /** 
+      * Removes elements from an existing matched set that match the selector inside the 
+      * parameter of :not().
+      */
+
+    µ( 'a:not(.home)' );
+
+
+**:nth-child(N)**
+
+.. code:: javascript
+
+    /** 
+      * Selects elements based on a simple provided algebraic expression (e.g. "2n" or "4n-1"). 
+      * Can do things like select even/odd elements, "every third", "the first five", etc.
+      */
+
+    µ( 'a:nth-child(2)' );
+    µ( 'a:nth-child(3n+1)' );
+    µ( 'a:nth-child(even)' );
+    µ( 'a:nth-child(odd)' );
+
+
+**:nth-last-child(N)**
+
+.. code:: javascript
+
+    /** 
+      * works exactly as :nth-child(N), but starts from the bottom
+      *
+      * Selects elements based on a simple provided algebraic expression (e.g. "2n" or "4n-1"). 
+      * Can do things like select even/odd elements, "every third", "the first five", etc.
+      */
+
+    µ( 'a:nth-last-child(2)' );
+    µ( 'a:nth-last-child(3n+1)' );
+    µ( 'a:nth-last-child(even)' );
+    µ( 'a:nth-last-child(odd)' );
+
+
+**:nth-last-of-type(N)**
+
+.. code:: javascript
+
+    /** 
+      * works exactly as :nth-of-type(N), but starts from the bottom
+      *
+      * Selects elements of a certain type based on a simple provided algebraic expression 
+      * (e.g. "2n" or "4n-1"). Can do things like select even/odd elements, "every third", 
+      * "the first five", etc.
+      */
+
+    µ( 'a:nth-last-of-type(2)' );
+    µ( 'a:nth-last-of-type(3n+1)' );
+    µ( 'a:nth-last-of-type(even)' );
+    µ( 'div img:nth-last-of-type(odd)' );
+
+
+**:nth-of-type(N)**
+
+.. code:: javascript
+
+    /** 
+      * Selects elements of a certain type based on a simple provided algebraic expression 
+      * (e.g. "2n" or "4n-1"). Can do things like select even/odd elements, "every third", 
+      * "the first five", etc.
+      */
+
+    µ( 'a:nth-of-type(2)' );
+    µ( 'a:nth-of-type(3n+1)' );
+    µ( 'a:nth-of-type(even)' );
+    µ( 'div img:nth-of-type(odd)' );
+
+
+**:odd**
+
+.. code:: javascript
+
+    /** 
+      * Matches the odd numbered instances of the already matched set. This is different than 
+      * :nth-child(2n+1) which will only select if the selector matches and it's odd. With :odd, 
+      * the selector matches, then it takes the odd ones, regardless of child position.
+      */
+
+    µ( 'input:odd' );
+
+
+**:only-of-type**
+
+.. code:: javascript
+
+    /** 
+      * Selects only if the element is the only one of its kind within the current parent.
+      */
+
+    µ( 'div img:only-of-type' );
+
+
 **:root**
 
 .. code:: javascript
 
     /** 
-      *  Selects the element that is at the root of the document. Almost certainly will 
-      *  select the <html> element, unless you are specifically working in some weird 
-      *  environment that somehow also allows CSS. Perhaps XML.
+      * Selects the element that is at the root of the document. Almost certainly will 
+      * select the <html> element, unless you are specifically working in some weird 
+      * environment that somehow also allows CSS. Perhaps XML.
       */
 
     µ( 'input:root' );
@@ -108,7 +328,7 @@ Microbe pseudoselector support
 .. code:: javascript
 
     /** 
-      *  Selects the element with an id that matches the page hash
+      * Selects the element with an id that matches the page hash
       */
 
     µ( 'input:target' );
