@@ -3,8 +3,7 @@ Microbe pseudo selector support
 
 **quick reference support list**
 
-
- supported selectors  |
+supported selectors  |
 ------------- | -------------
 :link  | 
 :focus | 
