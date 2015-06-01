@@ -3,40 +3,63 @@ Microbe pseudo selector support
 
 **quick reference support list**
 
-supported selectors  |
-------------- | -------------
-:link  | 
-:focus | 
-:enabled | 
-:disabled | 
-:checked | 
-:indeterminate  | 
-:first-child | 
-:last-child | 
-:nth-child(N) | 
-:nth-child(even) | 
-:nth-child(odd) | 
-:nth-of-type(N) | 
-:nth-of-type(even) | 
-:nth-of-type(odd) | 
-:first-of-type | 
-:last-of-type | 
-:nth-last-of-type(N) | 
-:nth-last-child(N) | 
-:only-of-type | 
-:not(S) | 
-:empty | 
-:target | 
-:root  | 
-:first  | 
-:last | 
-:contains(text) | 
-:lt(X) | 
-:gt(X) | 
-:even | 
-:odd | 
-:has(S) | 
-
++------------------------+
+|  Supported selectors   |
++========================+
+| :checked               |
++------------------------+
+| :contains(text)        |
++------------------------+
+| :disabled              |
++------------------------+
+| :empty                 |
++------------------------+
+| :enabled               |
++------------------------+
+| :even                  |
++------------------------+
+| :first                 |
++------------------------+
+| :first-child           |
++------------------------+
+| :first-of-type         |
++------------------------+
+| :focus                 |
++------------------------+
+| :gt(X)                 |
++------------------------+
+| :has(S)                |
++------------------------+
+| :indeterminate         |
++------------------------+
+| :last                  |
++------------------------+
+| :last-child            |
++------------------------+
+| :lt(X)                 |
++------------------------+
+| :nth-last-child(N)     |
++------------------------+
+| :nth-last-of-type(N)   |
++------------------------+
+| :last-of-type          |
++------------------------+
+| :link                  |
++------------------------+
+| :not(S)                |
++------------------------+
+| :nth-child(N)          |
++------------------------+
+| :nth-of-type(N)        |
++------------------------+
+| :odd                   |
++------------------------+
+| :only-of-type          |
++------------------------+
+| :root                  |
++------------------------+
+| :target                |
++------------------------+
 
 **:checked**
 
