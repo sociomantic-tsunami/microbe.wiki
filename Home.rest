@@ -4,7 +4,7 @@
 
 Either selects or creates an HTML element and wraps it into a Microbe instance.
 
-Microbe supports many pseudo selectors.  A complete list and usage can be found in [[Microbe-pseudoselector-support]]
+Microbe supports many pseudo selectors.  A complete list and usage can be found in [[Microbe-pseudo-selector-support]]
 
 .. code:: javascript
 
