@@ -1,6 +1,8 @@
 Microbe pseudo selector support
 ==============================
 
+full usage descriptions are after the quick reference list
+
 **quick reference support list**
 
 +------------------------+
