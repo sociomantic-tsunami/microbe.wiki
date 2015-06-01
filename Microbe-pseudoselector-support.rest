@@ -1,1 +1,114 @@
-gteger
+Microbe pseudoselector support
+==============================
+
+**:checked**
+
+.. code:: javascript
+
+    /** 
+      *  Selects checked elements
+      */
+
+    µ( 'input:checked' );
+
+
+**:disabled**
+
+.. code:: javascript
+
+    /** 
+      *  Selects disabled elements
+      */
+
+    µ( 'input:disabled' );
+
+
+**:enabled**
+
+.. code:: javascript
+
+    /** 
+      *  Selects enabled elements
+      */
+
+    µ( 'input:enabled' );
+
+
+**:first-child**
+
+.. code:: javascript
+
+    /** 
+      *  Selects the first element within a parent
+      */
+
+    µ( 'div:first-child' );
+
+
+**:focus**
+
+.. code:: javascript
+
+    /** 
+      *  Selects the current focus of the keyboard
+      */
+
+    µ( 'input:focus' );
+
+
+**:indeterminate**
+
+.. code:: javascript
+
+    /** 
+      *  Selects elements that are neither enabled nor disabled.  This is normally
+      *  caused by page load, before any user interaction
+      */
+
+    µ( 'input:indeterminate' );
+
+
+**:last-child**
+
+.. code:: javascript
+
+    /** 
+      *  Selects the last element within a parent
+      */
+
+    µ( 'div:last-child' );
+
+
+**:link**
+
+.. code:: javascript
+
+    /** 
+      * Not all anchor tags are links.  This will only return <a> tags that have a valid href
+      */
+
+    µ( 'a:link' );
+
+
+**:root**
+
+.. code:: javascript
+
+    /** 
+      *  Selects the element that is at the root of the document. Almost certainly will 
+      *  select the <html> element, unless you are specifically working in some weird 
+      *  environment that somehow also allows CSS. Perhaps XML.
+      */
+
+    µ( 'input:root' );
+
+
+**:target**
+
+.. code:: javascript
+
+    /** 
+      *  Selects the element with an id that matches the page hash
+      */
+
+    µ( 'input:target' );
