@@ -1,6 +1,5 @@
-**µ.js**
-
-**Microbe Constructor**
+Microbe Constructor
+===================
 
 Either selects or creates an HTML element and wraps it into a Microbe instance.
 
@@ -21,6 +20,9 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
     µ( _selector, [ _scope, _elements ] );
 
+
+Microbe Methods
+===============
 
 **addClass**
 
