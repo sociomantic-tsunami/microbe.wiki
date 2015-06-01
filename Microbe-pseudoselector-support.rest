@@ -39,7 +39,7 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects elements which contain no text and no child elements. e.g. <p></p>
+      * Selects elements which contain no text and no child elements.
       */
 
     µ( 'div:empty' );
@@ -61,9 +61,11 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Matches the even numbered instances of the already matched set. This is different than 
-      * :nth-child(2n) which will only select if the selector matches and it's even. With :even, 
-      * the selector matches, then it takes the even ones, regardless of child position.
+      * Matches the even numbered instances of the already matched set. 
+      * This is different than :nth-child(2n) which will only select if 
+      * the selector matches and it's even. With :even, the selector 
+      * matches, then it takes the even ones, regardless of child 
+      * position.
       */
 
     µ( 'input:even' );
@@ -74,10 +76,11 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Matches the first instance of the already matched set. This is different than 
-      * :nth-child(1) which will only select if the selector matches and it's the first child. 
-      * With :first, the selector matches, then it takes the first one it finds regardless 
-      * of child position.
+      * Matches the first instance of the already matched set. 
+      * This is different than :nth-child(1) which will only select if 
+      * the selector matches and it's the first child. With :first, 
+      * the selector matches, then it takes the first one it finds 
+      * regardless of child position.
       */
 
     µ( 'input:first' );
@@ -121,7 +124,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * The same as :nth-child(n+X), as in it selects everything except the "first (X-1) elements"
+      * The same as :nth-child(n+X), as in it selects everything 
+      * except the "first (X-1) elements"
       */
 
     µ( 'a:gt(2)' );
@@ -132,7 +136,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Select elements that have a descendant of a certain selector before matching
+      * Select elements that have a descendant of a certain selector 
+      * before matching
       */
 
     µ( 'div:has(.input)' );
@@ -143,8 +148,9 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects elements that are neither enabled nor disabled.  This is normally
-      * caused by page load, before any user interaction
+      * Selects elements that are neither enabled nor disabled. 
+      * This is normally caused by page load, before any user 
+      * interaction
       */
 
     µ( 'input:indeterminate' );
@@ -155,9 +161,10 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Matches the last instance of the already matched set. This is different than 
-      * :nth-last-child(1) which will only select if the selector matches and it's the 
-      * last child. With :last, the selector matches, then it takes the last one it finds 
+      * Matches the last instance of the already matched set. This 
+      * is different than :nth-last-child(1) which will only select 
+      * if the selector matches and it's the last child. With :last, 
+      * the selector matches, then it takes the last one it finds 
       * regardless of child position.
       */
 
@@ -191,7 +198,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Not all anchor tags are links.  This will only return <a> tags that have a valid href
+      * Not all anchor tags are links.  This will only return <a> 
+      * tags that have a valid href
       */
 
     µ( 'a:link' );
@@ -202,7 +210,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * The same as :nth-child(-n+X), as in it selects the "first X elements"
+      * The same as :nth-child(-n+X), as in it selects the "first X 
+      * elements"
       */
 
     µ( 'a:lt(2)' );
@@ -213,8 +222,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Removes elements from an existing matched set that match the selector inside the 
-      * parameter of :not().
+      * Removes elements from an existing matched set that match the 
+      * selector inside the parameter of :not().
       */
 
     µ( 'a:not(.home)' );
@@ -225,8 +234,9 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects elements based on a simple provided algebraic expression (e.g. "2n" or "4n-1"). 
-      * Can do things like select even/odd elements, "every third", "the first five", etc.
+      * Selects elements based on a simple provided algebraic expression 
+      * (e.g. "2n" or "4n-1"). Can do things like select even/odd 
+      * elements, "every third", "the first five", etc.
       */
 
     µ( 'a:nth-child(2)' );
@@ -242,8 +252,9 @@ Microbe pseudo selector support
     /** 
       * works exactly as :nth-child(N), but starts from the bottom
       *
-      * Selects elements based on a simple provided algebraic expression (e.g. "2n" or "4n-1"). 
-      * Can do things like select even/odd elements, "every third", "the first five", etc.
+      * Selects elements based on a simple provided algebraic 
+      * expression (e.g. "2n" or "4n-1"). Can do things like select 
+      * even/odd elements, "every third", "the first five", etc.
       */
 
     µ( 'a:nth-last-child(2)' );
@@ -259,9 +270,9 @@ Microbe pseudo selector support
     /** 
       * works exactly as :nth-of-type(N), but starts from the bottom
       *
-      * Selects elements of a certain type based on a simple provided algebraic expression 
-      * (e.g. "2n" or "4n-1"). Can do things like select even/odd elements, "every third", 
-      * "the first five", etc.
+      * Selects elements of a certain type based on a simple provided 
+      * algebraic expression (e.g. "2n" or "4n-1"). Can do things like 
+      * select even/odd elements, "every third", "the first five", etc.
       */
 
     µ( 'a:nth-last-of-type(2)' );
@@ -275,9 +286,9 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects elements of a certain type based on a simple provided algebraic expression 
-      * (e.g. "2n" or "4n-1"). Can do things like select even/odd elements, "every third", 
-      * "the first five", etc.
+      * Selects elements of a certain type based on a simple provided 
+      * algebraic expression (e.g. "2n" or "4n-1"). Can do things like 
+      * select even/odd elements, "every third", "the first five", etc.
       */
 
     µ( 'a:nth-of-type(2)' );
@@ -291,9 +302,10 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Matches the odd numbered instances of the already matched set. This is different than 
-      * :nth-child(2n+1) which will only select if the selector matches and it's odd. With :odd, 
-      * the selector matches, then it takes the odd ones, regardless of child position.
+      * Matches the odd numbered instances of the already matched set. 
+      * This is different than :nth-child(2n+1) which will only select 
+      * if the selector matches and it's odd. With :odd, the selector 
+      * matches, then it takes the odd ones, regardless of child position.
       */
 
     µ( 'input:odd' );
@@ -304,7 +316,8 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects only if the element is the only one of its kind within the current parent.
+      * Selects only if the element is the only one of its kind within 
+      * the current parent.
       */
 
     µ( 'div img:only-of-type' );
@@ -315,9 +328,10 @@ Microbe pseudo selector support
 .. code:: javascript
 
     /** 
-      * Selects the element that is at the root of the document. Almost certainly will 
-      * select the <html> element, unless you are specifically working in some weird 
-      * environment that somehow also allows CSS. Perhaps XML.
+      * Selects the element that is at the root of the document. Almost 
+      * certainly will select the <html> element, unless you are 
+      * specifically working in some weird environment that somehow 
+      * also allows CSS. Perhaps XML.
       */
 
     µ( 'input:root' );
