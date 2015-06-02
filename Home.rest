@@ -274,6 +274,7 @@ Changes the innerHtml to the supplied string.  If the value is omitted, simply r
      * called after http(), http.get(), or http.post(), this is
      * called passing the error as the first parameter to the callback
      */
+    µ.http( _parameters ).then( _cb ).catch( _cb );
 
     
     /**
