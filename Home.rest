@@ -25,12 +25,12 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 
 
-This full list is left here until the other modules are correctly linked, but to see the latest up to date info, see the module pages
+**This full list is left here until the other modules are correctly linked, but to see the latest up to date info, see the module pages**
 
 
+[][][][]
+========
 
-Microbe Methods
-===============
 
 **addClass**
 
