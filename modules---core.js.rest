@@ -335,6 +335,20 @@ Changes the inner text to the supplied string. If the value is omitted, simply r
     µ( _selector ).text( [ _value ] );
 
 
+**toArray**
+
+Returns all the elements in an array.
+
+.. code:: javascript
+
+    /**
+      * @return  {Array}
+      */
+
+    µ.toArray( obj );
+    µ( _selector ).toArray();
+
+
 **toggleClass**
 
 Removes the class if the elements have it, and adds it if they don't
@@ -348,3 +362,17 @@ Removes the class if the elements have it, and adds it if they don't
       */
 
     µ( _selector ).toggleClass( _class );
+
+
+**toString**
+
+Returns the type of Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {String}
+      */
+
+    µ.toString();
+    µ( _selector ).toString();
