@@ -281,6 +281,18 @@ Method removes the given class from the current object or the given element.
     µ( _selector ).removeClass( _class );
 
 
+**root**
+
+Returns the root elements of the document
+
+.. code:: javascript
+
+    /** 
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).root();
+
 **selector**
 
 Returns the CSS selector for a microbe.
