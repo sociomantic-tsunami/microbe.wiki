@@ -1,0 +1,337 @@
+core.js methods
+===============
+
+**addClass**
+
+Adds the passed class to the current element(s).
+
+.. code:: javascript
+
+    /**
+      * @param   {String}            _class              class to add
+      *
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).addClass( _class );
+
+
+**attr**
+
+Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
+
+.. code:: javascript
+
+    /**
+      * @param   {String}            _attribute          attribute name
+      * @param   {String}            _value              attribute value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
+
+    µ( _selector ).attr( _attribute, [ _value ] );
+
+
+**children**
+
+Gets an array of all the given elements children
+
+.. code:: javascript
+
+    /**
+      * @return {Array}                                  array of microbes
+      */ 
+
+    µ( _selector ).children();
+
+
+**css**
+
+Changes the CSS by writing the given property and value inline to the supplied elements. (properties should be supplied in javascript format).  If the value is omitted, simply returns the current css value of the element.
+
+.. code:: javascript
+
+    /** 
+      * @param   {String}            _attribute          css property
+      * @param   {String}            _value              css value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
+
+    µ( _selector ).css( _property, [ _value ] );
+
+
+**each**
+
+Iterates through all the elements an execute the function on each of them
+
+.. code:: javascript
+
+    /**
+      * @param  {Function}           _callback           function to apply to each item
+      * 
+      * @return {Array}
+      */
+
+    µ( _selector ).each( _callback( item, index ){} );
+
+
+**extend**
+
+Extends a microbe, object, or array with as many objects or arrays as are passed
+
+.. code:: javascript
+
+    /**
+      * @return {Object}
+      */
+
+    µ.extend( obj1, obj2, [ obj3, ... ] );
+
+    µ( _selector ).extend( obj1, [ obj2, obj3, ... ] );
+
+
+**filter**
+
+Filters a microbe by the given given selector string
+
+.. code:: javascript
+
+    /**
+     * @param  {String}             filter            selector to filter by
+     *
+     * @return {Microbe}
+     */
+
+    µ( _selector ).filter( filter );
+
+
+**find**
+
+Finds a child element with the given selector inside the scope of the current microbe
+
+.. code:: javascript
+
+    /**
+     * @param  {String}             selector            selector to search for
+     *
+     * @return {Microbe}
+     */
+
+    µ( _selector ).find( selector );
+
+
+**first**
+
+Gets the first HTML Element of the current object, and wraps it in Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).first();
+
+
+**getParentIndex**
+
+Gets the index of the item in it's parentNode's children array
+
+.. code:: javascript
+
+    /**
+      * @return {Array}                       array of indexes
+      */
+
+    µ( _selector ).getParentIndex();
+
+
+**hasClass**
+
+Checks if the current object or the given element has the given class
+
+.. code:: javascript
+
+    /**
+      * @param   {String}            _class              class to check
+      * 
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).hasClass( _class );
+
+
+**html**
+
+Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
+
+.. code:: javascript
+
+    /** 
+      * @param   {String}            _value              html value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
+
+    µ( _selector ).html( [ _value ] );
+
+
+**indexOf**
+
+Returns the index of an element in this microbe
+
+.. code:: javascript
+
+    /**
+      * @param {Element}             _el                 element to check 
+      * 
+      * @return {Number}
+      */
+
+    µ( _selector ).indexOf( _el );
+
+
+**last**
+
+Gets the last HTML Element of the current object, and wraps it in Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).last();
+
+
+**map**
+
+Native map function
+
+.. code:: javascript
+
+    /**
+      * @param  {Function}           callback            function to apply to all element
+      * 
+      * @return {Array}                                  array of callback returns  
+      */
+
+    µ( _selector ).map( callback );
+
+
+**merge**
+
+Combines microbes or array elements.
+
+.. code:: javascript
+
+    /**
+      * @param  {Object or Array}        first               first array or array-like object
+      * @param  {Object or Array}        second              second array or array-like object
+      * 
+      * @return {Object or Array}                            combined arr or obj (based off first)
+      */
+     
+    µ.merge( _obj, _obj2 );
+
+    µ( _selector ).merge( _obj );
+
+
+**parent**
+
+Sets all elements in µ to their parent nodes
+
+.. code:: javascript
+
+    /**
+      * @return {Microbe}
+      */
+
+    µ( _selector ).parent();
+
+
+**push**
+
+Adds a new element to a microbe
+
+.. code:: javascript
+
+    /**
+      * @param  {Element}            _el                 element to add
+      *      
+      * @return {Microbe}                            
+      */ 
+
+    µ( _selector ).push( element );
+
+
+**removeClass**
+
+Method removes the given class from the current object or the given element.
+
+.. code:: javascript
+
+    /** 
+      * @param   {String}            _class              class to remove
+      * 
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).removeClass( _class );
+
+
+**selector**
+
+Returns the CSS selector for a microbe.
+
+.. code:: javascript
+
+    /**
+      * @return {String}                                  combined selectors
+      */
+
+    µ( _selector ).selector();
+
+
+**splice**
+
+Native splice wrapped in a microbe
+
+.. code:: javascript
+
+    /**     
+      * @return {Microbe}                                  
+      */ 
+
+    µ( _selector ).splice( _start, _end );
+
+
+**text**
+
+Changes the inner text to the supplied string. If the value is omitted, simply returns the current inner html value of the element.
+
+.. code:: javascript
+
+    /**
+      * @param   {String}            _value              Text value (optional)
+      * 
+      * @return  {Microbe or Array}
+      */
+
+    µ( _selector ).text( [ _value ] );
+
+
+**toggleClass**
+
+Removes the class if the elements have it, and adds it if they don't
+
+.. code:: javascript
+
+    /**
+      * @param   {String}            _class              class to add
+      * 
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).toggleClass( _class );
