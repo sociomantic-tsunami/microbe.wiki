@@ -1,0 +1,61 @@
+dom.js Methods
+===============
+
+**append**
+
+Appends an element or elements to the Microbe.  If there is more than one target the next ones are cloned.
+
+.. code:: javascript
+
+    /**
+      * @param   {Element Array or Microbe}  _el           element(s) to append
+      *
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).append( _el );
+
+
+**insertAfter**
+
+Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
+
+.. code:: javascript
+
+    /**
+      * @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
+      * 
+      * @param  {Object or String}   _elAfter            element to insert
+      * 
+      * @return {Microbe}
+      */
+
+    µ( _selector ).insertAfter( _elAfter );
+
+
+**ready**
+
+Sets a function to run on window load
+
+.. code:: javascript
+
+    /**
+      * @param   {Function}             _cb                  callback to run on load
+      * 
+      * @return  {void}
+      */
+     
+    µ.ready( _cb );
+
+
+**remove**
+
+Removes an element or elements from the DOM
+
+.. code:: javascript
+
+    /** 
+      * @return {Microbe}
+      */ 
+
+    µ( _selector ).remove();
