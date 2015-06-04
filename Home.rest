@@ -22,704 +22,80 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 
 
+`addClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#addClass>`_
 
 
+`attr <https://github.com/sociomantic/microbe/wiki/modules---core.js#attr>`_
 
-**This full list is left here until the other modules are correctly linked, but to see the latest up to date info, see the module pages**
 
+`children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
 
-[][][][]
-========
 
+`css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
 
-**addClass**
 
-Adds the passed class to the current element(s).
+`each <https://github.com/sociomantic/microbe/wiki/modules---core.js#each>`_
 
-.. code:: javascript
 
-    /**
-      * @param   {String}            _class              class to add
-      *
-      * @return  {Microbe}
-      */
+`extend <https://github.com/sociomantic/microbe/wiki/modules---core.js#extend>`_
 
-    µ( _selector ).addClass( _class );
 
-**append**
+`filter <https://github.com/sociomantic/microbe/wiki/modules---core.js#filter>`_
 
-Appends an element or elements to the Microbe.  If there is more than one target the next ones are cloned.
 
-.. code:: javascript
+`find <https://github.com/sociomantic/microbe/wiki/modules---core.js#find>`_
 
-    /**
-      * @param   {Element Array or Microbe}  _el           element(s) to append
-      *
-      * @return  {Microbe}
-      */
 
-    µ( _selector ).append( _el );
+`first <https://github.com/sociomantic/microbe/wiki/modules---core.js#first>`_
 
-**attr**
 
-Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
+`getParentIndex <https://github.com/sociomantic/microbe/wiki/modules---core.js#getParentIndex>`_
 
-.. code:: javascript
 
-    /**
-      * @param   {String}            _attribute          attribute name
-      * @param   {String}            _value              attribute value (optional)
-      * 
-      * @return  {Microbe or Array}
-      */
+`hasClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#hasClass>`_
 
-    µ( _selector ).attr( _attribute, [ _value ] );
 
-**capitalise**
-**capitalize**
+`html <https://github.com/sociomantic/microbe/wiki/modules---core.js#html>`_
 
-Capitalizes every word in a string or an array of strings and returns the type that it was given
 
-.. code:: javascript
+`indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
 
-    /**
-      * @param  {String or Array}        text                string(s) to capitalize
-      * 
-      * @return {String or Array}                            capitalized string(s)
-      */
-     
-        µ.capitalize( _strings );
 
-        µ.capitalise( _strings );
+`last <https://github.com/sociomantic/microbe/wiki/modules---core.js#last>`_
 
-**children**
 
-Gets an array of all the given elements children
+`map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
 
-.. code:: javascript
 
-    /**
-      * @return {Array}                                  array of microbes
-      */ 
+`merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
 
-    µ( _selector ).children();
 
-**css**
+`parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
 
-Changes the CSS by writing the given property and value inline to the supplied elements. (properties should be supplied in javascript format).  If the value is omitted, simply returns the current css value of the element.
 
-.. code:: javascript
+`push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
 
-    /** 
-      * @param   {String}            _attribute          css property
-      * @param   {String}            _value              css value (optional)
-      * 
-      * @return  {Microbe or Array}
-      */
 
-    µ( _selector ).css( _property, [ _value ] );
+`removeClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#removeClass>`_
 
-**each**
 
-Iterates through all the elements an execute the function on each of them
+`root <https://github.com/sociomantic/microbe/wiki/modules---core.js#root>`_
 
-.. code:: javascript
 
-    /**
-      * @param  {Function}           _callback           function to apply to each item
-      * 
-      * @return {Array}
-      */
+`selector <https://github.com/sociomantic/microbe/wiki/modules---core.js#selector>`_
 
-    µ( _selector ).each( _callback( item, index ){} );
 
-**emit**
+`splice <https://github.com/sociomantic/microbe/wiki/modules---core.js#splice>`_
 
-Emits a custom event to the HTMLElements of the current object
 
-.. code:: javascript
+`text <https://github.com/sociomantic/microbe/wiki/modules---core.js#text>`_
 
-    /**
-      * 
-      * @param   {String}            _event              HTMLEvent
-      * @param   {Object}            _data               event data
-      * @param   {Boolean}           _bubbles            event bubbles?
-      * @param   {Boolean}           _cancelable         cancelable?
-      *
-      * @return  {Microbe}
-      */
 
-    µ( _selector ).emit( _event, _data, [ _bubbles, _cancelable ] );
+`toArray <https://github.com/sociomantic/microbe/wiki/modules---core.js#toArray>`_
 
-**extend**
 
-Extends a microbe, object, or array with as many objects or arrays as are passed
+`toggleClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#toggleClass>`_
 
-.. code:: javascript
 
-    /**
-      * @return {Object}
-      */
+`toString <https://github.com/sociomantic/microbe/wiki/modules---core.js#toString>`_
 
-    µ.extend( obj1, obj2, [ obj3, ... ] );
-
-    µ( _selector ).extend( obj1, [ obj2, obj3, ... ] );
-
-
-**filter**
-
-Filters a microbe by the given given selector string
-
-.. code:: javascript
-
-    /**
-     * @param  {String}             filter            selector to filter by
-     *
-     * @return {Microbe}
-     */
-
-    µ( _selector ).filter( filter );
-
-
-**find**
-
-Finds a child element with the given selector inside the scope of the current microbe
-
-.. code:: javascript
-
-    /**
-     * @param  {String}             selector            selector to search for
-     *
-     * @return {Microbe}
-     */
-
-    µ( _selector ).find( selector );
-
-
-**first**
-
-Gets the first HTML Element of the current object, and wraps it in Microbe.
-
-.. code:: javascript
-
-    /**
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).first();
-
-**get**
-
-Gets the saved value from each element in the microbe in an array
-
-.. code:: javascript
-
-    /**
-     * @param  {String}             _prop               property to get
-     * 
-     * @return {Array}                                  array of values
-     */
-
-    µ( _selector ).get( prop );
-
-**getParentIndex**
-
-Gets the index of the item in it's parentNode's children array
-
-.. code:: javascript
-
-    /**
-      * @return {Array}                       array of indexes
-      */
-
-    µ( _selector ).getParentIndex();
-
-**hasClass**
-
-Checks if the current object or the given element has the given class
-
-.. code:: javascript
-
-    /**
-      * @param   {String}            _class              class to check
-      * 
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).hasClass( _class );
-
-**html**
-
-Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
-
-.. code:: javascript
-
-    /** 
-      * @param   {String}            _value              html value (optional)
-      * 
-      * @return  {Microbe or Array}
-      */
-
-    µ( _selector ).html( [ _value ] );
-
-**http**
-
-.. code:: javascript
-
-    /**
-     * http takes as many as necessary parameters, with url being the only required.
-     * The return then has the methods .then( _cb ) and .error( _cb )
-     *
-     * @param {Object}             _parameters          http parameters. possible properties
-     *                                                  method, url, data, user, password, headers, async
-     * .then()
-     *
-     * called after http(), http.get(), or http.post(), this is
-     * called passing the result as the first parameter to the callback
-     *
-     * .catch()
-     *
-     * called after http(), http.get(), or http.post(), this is
-     * called passing the error as the first parameter to the callback
-     */
-    µ.http( _parameters ).then( _cb ).catch( _cb );
-
-    
-    /**
-     * Syntactic shortcut for simple GET requests
-     *
-     * @param  {String}             _url                file url
-     *
-     * @return {Object}                                 contains .then() and .catch()
-     */
-    µ.http.get( _url ).then( _cb ).catch( _cb );
-
-    /**
-     * Syntactic shortcut for simple POST requests
-     *
-     * @param  {String}             _url                file url
-     * @param  {Object or String}   _data               data to post to location
-     *
-     * @return {Object}                                 contains .then() and .catch()
-     */
-    µ.http.post( _url, _data ).then( _cb ).catch( _cb );
-
-**identify**
-
-Returns itself if a value needs to be executed
-
-.. code:: javascript
-
-    /**
-      * @param  {any}                    value               any value
-      *
-      * @return {value}
-      */
-
-    µ.identify( value );
-
-**indexOf**
-
-Returns the index of an element in this microbe
-
-.. code:: javascript
-
-    /**
-      * @param {Element}             _el                 element to check 
-      * 
-      * @return {Number}
-      */
-
-    µ( _selector ).indexOf( _el );
-
-**insertAfter**
-
-Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
-
-.. code:: javascript
-
-    /**
-      * @example µ( '.elementsInDom' ).insertAfter( µElementToInsert )
-      * 
-      * @param  {Object or String}   _elAfter            element to insert
-      * 
-      * @return {Microbe}
-      */
-
-    µ( _selector ).insertAfter( _elAfter );
-
-**isArray**
-
-Checks if the passed object is an array
-
-.. code:: javascript
-
-    /**
-      * @param {Object}
-      *
-      * @return {Boolean}
-      */
-
-    µ.isArray( prop );
-
-**isEmpty**
-
-Checks if the passed object is empty
-
-.. code:: javascript
-
-    /**
-      * @param  {Object}                 obj                 object to check
-      * 
-      * @return {Boolean}                                    empty or not
-      */
-
-    µ.isEmpty( obj );
-
-**isFunction**
-
-Checks if the passed parameter is a function
-
-.. code:: javascript
-
-    /**
-      * @param  {Object}                 obj                 object to check
-      * 
-      * @return {Boolean}                                    function or not
-      */
-
-    µ.isFunction( obj );
-
-**isUndefined**
-
-.. code:: javascript
-
-    /**
-      * @param  {String}                obj                 property
-      * @param  {Object}                parent              object to check
-      * 
-      * @return {Boolean}                                    obj in parent
-      */
-
-    µ.isUndefined( obj, parent );
-
-**isWindow**
-
-Checks if the passed parameter equals window
-
-.. code:: javascript
-
-    /**
-      * @param  {Object}                 obj                 object to check
-      * 
-      * @return {Boolean}                                    isWindow or not
-      */
-
-    µ.isWindow( obj );
-
-
-**last**
-
-Gets the last HTML Element of the current object, and wraps it in Microbe.
-
-.. code:: javascript
-
-    /**
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).last();
-
-**map**
-
-Native map function
-
-.. code:: javascript
-
-    /**
-      * @param  {Function}           callback            function to apply to all element
-      * 
-      * @return {Array}                                  array of callback returns  
-      */
-
-    µ( _selector ).map( callback );
-
-**merge**
-
-Combines microbes or array elements.
-
-.. code:: javascript
-
-    /**
-      * @param  {Object or Array}        first               first array or array-like object
-      * @param  {Object or Array}        second              second array or array-like object
-      * 
-      * @return {Object or Array}                            combined arr or obj (based off first)
-      */
-     
-    µ.merge( _obj, _obj2 );
-
-    µ( _selector ).merge( _obj );
-
-**noop**
-
-https://en.wikipedia.org/wiki/Xyzzy_(computing)
-
-.. code:: javascript
-
-    /**
-      * @return {void}
-      */
-     
-    µ.noop();
-
-    µ.xyzzy();
-
-**observe**
-
-Applies a function to an element if it is changed from within microbe
-
-.. code:: javascript
-     
-    /**
-      * @param  {Function}           function            function to apply
-      * @param  {String}             _prop               property to observe
-      * @param  {Boolean}            _once               bool to trigger auto unobserve
-      *
-      * @return {Microbe}
-      */
-
-    µ( _selector ).observe( prop, func, [ _once ] );
-
-**Observe Once**
-
-Applies a function to an element if it is changed from within µ (once)
-
-.. code:: javascript
-    
-    /**
-     * @param  {Function}           func                function to apply
-     * @param  {String}             _prop               property to observe
-     *
-     * @return {Microbe}
-     */
-
-    µ( _selector ).observeOnce( func, _prop );
-
-**off**
-
-Unbinds an event.  If no event is supplied it will unbind all events
-
-.. code:: javascript
-
-    /**
-     * @param   {String}            _event                  event name
-     * @param   {Function}          _callback               callback function
-     * @param   {Object}            _el                     HTML element to modify 
-     *
-     * @return  {Microbe}
-     */
-
-    µ( _selector ).off = function( [ _event, _callback ] );
-
-**on**
-
-Binds an event to the HTMLElements of the current object or to the given element.
-
-.. code:: javascript
-
-    /**
-      * @param   {String}            _event              HTMLEvent
-      * @param   {Function}          _callback           callback function
-      *
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).on( _event, _callback );
-
-**parent**
-
-Sets all elements in µ to their parent nodes
-
-.. code:: javascript
-
-    /**
-      * @return {Microbe}
-      */
-
-    µ( _selector ).parent();
-
-**push**
-
-Adds a new element to a microbe
-
-.. code:: javascript
-
-    /**
-      * @param  {Element}            _el                 element to add
-      *      
-      * @return {Microbe}                            
-      */ 
-
-    µ( _selector ).push( element );
-
-**ready**
-
-Sets a function to run on window load
-
-.. code:: javascript
-
-    /**
-      * @param   {Function}             _cb                  callback to run on load
-      * 
-      * @return  {void}
-      */
-     
-    µ.ready( _cb );
-
-**remove**
-
-Removes an element or elements from the DOM
-
-.. code:: javascript
-
-    /** 
-      * @return {Microbe}
-      */ 
-
-    µ( _selector ).remove();
-
-**removeClass**
-
-Method removes the given class from the current object or the given element.
-
-.. code:: javascript
-
-    /** 
-      * @param   {String}            _class              class to remove
-      * 
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).removeClass( _class );
-
-**selector**
-
-Returns the CSS selector for a microbe.
-
-.. code:: javascript
-
-    /**
-      * @return {String}                                  combined selectors
-      */
-
-    µ( _selector ).selector();
-
-**set**
-
-Sets the value to the data object in the each element in the microbe 
-
-.. code:: javascript
-
-    /**
-     * @param  {String}             prop                property to set
-     * @param  {String}             value               value to set to
-     *
-     * @return {Microbe}
-     */
-
-    µ( _selector ).set( prop, value );
-
-**splice**
-
-Native splice wrapped in a microbe
-
-.. code:: javascript
-
-    /**     
-      * @return {Microbe}                                  
-      */ 
-
-    µ( _selector ).splice( _start, _end );
-
-**text**
-
-Changes the inner text to the supplied string. If the value is omitted, simply returns the current inner html value of the element.
-
-.. code:: javascript
-
-    /**
-      * @param   {String}            _value              Text value (optional)
-      * 
-      * @return  {Microbe or Array}
-      */
-
-    µ( _selector ).text( [ _value ] );
-
-**toggleClass**
-
-Removes the class if the elements have it, and adds it if they don't
-
-.. code:: javascript
-
-    /**
-      * @param   {String}            _class              class to add
-      * 
-      * @return  {Microbe}
-      */
-
-    µ( _selector ).toggleClass( _class );
-
-**toString**
-
-Returns the type of Microbe.
-
-.. code:: javascript
-
-    /**
-      * @return  {String}
-      */
-
-    µ.toString();
-    µ( _selector ).toString();
-
-**toArray**
-
-Returns all the elements in an array.
-
-.. code:: javascript
-
-    /**
-      * @return  {Array}
-      */
-
-    µ.toArray( obj );
-    µ( _selector ).toArray();
-
-**typeOf**
-
-Returns the type of the parameter passed to it
-
-.. code:: javascript
-
-    /**
-      * @param  {all}                    obj                 parameter to test
-      *
-      * @return {String}                                     typeof obj
-      */
-
-    µ.type( obj );
-
-**unobserve**
-
-Stops watching the data changes of a microbe
-
-.. code:: javascript
-     
-    /**
-     * @param   {String}            _prop               property to stop observing
-     *
-     * @return  {Microbe}
-     */
-
-    µ( _selector ).unobserve( _prop );
