@@ -1,7 +1,8 @@
 events.js Methods
 =================
 
-**emit**
+emit
+====
 
 Emits a custom event to the HTMLElements of the current object
 
@@ -20,7 +21,8 @@ Emits a custom event to the HTMLElements of the current object
     µ( _selector ).emit( _event, _data, [ _bubbles, _cancelable ] );
 
 
-**off**
+off
+===
 
 Unbinds an event.  If no event is supplied it will unbind all events
 
@@ -37,7 +39,8 @@ Unbinds an event.  If no event is supplied it will unbind all events
     µ( _selector ).off = function( [ _event, _callback ] );
 
 
-**on**
+on
+==
 
 Binds an event to the HTMLElements of the current object or to the given element.
 
