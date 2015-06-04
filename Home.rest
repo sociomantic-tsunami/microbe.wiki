@@ -49,6 +49,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `html <https://github.com/sociomantic/microbe/wiki/modules---core.js#html>`_
 
+'http <https://github.com/sociomantic/microbe/wiki/modules---http.js#http>`_
+
 `indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
 
 `insertAfter <https://github.com/sociomantic/microbe/wiki/modules---dom.js#insertAfter>`_
@@ -86,4 +88,3 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `toggleClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#toggleClass>`_
 
 `toString <https://github.com/sociomantic/microbe/wiki/modules---core.js#toString>`_
-
