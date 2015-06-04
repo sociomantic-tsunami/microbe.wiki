@@ -6,7 +6,10 @@ Adds the passed class to the current element(s).
 .. code:: javascript
 
     /**
-      * @param   {String}            _class              class to add
+      * @param   {String Array}      _class              class to add.  this accepts 
+      *                                                  strings and array of strings.  
+      *                                                  the strings can be a class or 
+      *                                                  classes seperated with spaces
       *
       * @return  {Microbe}
       */
@@ -303,7 +306,10 @@ Method removes the given class from the current object or the given element.
 .. code:: javascript
 
     /** 
-      * @param   {String}            _class              class to remove
+      * @param   {String Array}      _class              class to remove.  this accepts 
+      *                                                  strings and array of strings.  
+      *                                                  the strings can be a class or 
+      *                                                  classes seperated with spaces
       * 
       * @return  {Microbe}
       */
