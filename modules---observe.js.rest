@@ -34,7 +34,7 @@ Applies a function to an element if it is changed from within microbe
 
     µ( _selector ).observe( prop, func, [ _once ] );
 
-Observe Once
+observeOnce
 ============
 
 Applies a function to an element if it is changed from within µ (once)
