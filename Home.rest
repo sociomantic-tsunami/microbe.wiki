@@ -27,6 +27,10 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `attr <https://github.com/sociomantic/microbe/wiki/modules---core.js#attr>`_
 
+`capitalise <https://github.com/sociomantic/microbe/wiki/modules---root.js#capitalise>`_
+
+`capitalize <https://github.com/sociomantic/microbe/wiki/modules---root.js#capitalize>`_
+
 `children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
 
 `css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
@@ -43,6 +47,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `first <https://github.com/sociomantic/microbe/wiki/modules---core.js#first>`_
 
+`get <https://github.com/sociomantic/microbe/wiki/modules---observe.js#get>`_
+
 `getParentIndex <https://github.com/sociomantic/microbe/wiki/modules---core.js#getParentIndex>`_
 
 `hasClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#hasClass>`_
@@ -51,15 +57,37 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 'http <https://github.com/sociomantic/microbe/wiki/modules---http.js#http>`_
 
+`extend <https://github.com/sociomantic/microbe/wiki/modules---root.js#extend>`_
+
+`identity <https://github.com/sociomantic/microbe/wiki/modules---root.js#identity>`_
+
 `indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
 
 `insertAfter <https://github.com/sociomantic/microbe/wiki/modules---dom.js#insertAfter>`_
+
+`isArray <https://github.com/sociomantic/microbe/wiki/modules---root.js#isArray>`_
+
+`isEmpty <https://github.com/sociomantic/microbe/wiki/modules---root.js#isEmpty>`_
+
+`isFunction <https://github.com/sociomantic/microbe/wiki/modules---root.js#isFunction>`_
+
+`isObject <https://github.com/sociomantic/microbe/wiki/modules---root.js#isObject>`_
+
+`isUndefined <https://github.com/sociomantic/microbe/wiki/modules---root.js#isUndefined>`_
+
+`isWindow <https://github.com/sociomantic/microbe/wiki/modules---root.js#isWindow>`_
 
 `last <https://github.com/sociomantic/microbe/wiki/modules---core.js#last>`_
 
 `map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
 
 `merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
+
+`noop <https://github.com/sociomantic/microbe/wiki/modules---root.js#noop>`_
+
+`observe <https://github.com/sociomantic/microbe/wiki/modules---observe.js#observe>`_
+
+`observeOnce <https://github.com/sociomantic/microbe/wiki/modules---observe.js#observeOnce>`_
 
 `off <https://github.com/sociomantic/microbe/wiki/modules---events.js#off>`_
 
@@ -79,12 +107,22 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `selector <https://github.com/sociomantic/microbe/wiki/modules---core.js#selector>`_
 
+`set <https://github.com/sociomantic/microbe/wiki/modules---observe.js#set>`_
+
 `splice <https://github.com/sociomantic/microbe/wiki/modules---core.js#splice>`_
 
 `text <https://github.com/sociomantic/microbe/wiki/modules---core.js#text>`_
 
 `toArray <https://github.com/sociomantic/microbe/wiki/modules---core.js#toArray>`_
 
+`toString <https://github.com/sociomantic/microbe/wiki/modules---root.js#toString>`_
+
 `toggleClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#toggleClass>`_
 
 `toString <https://github.com/sociomantic/microbe/wiki/modules---core.js#toString>`_
+
+`typeOf <https://github.com/sociomantic/microbe/wiki/modules---root.js#typeOf>`_
+
+`unobserve <https://github.com/sociomantic/microbe/wiki/modules---observe.js#unobserve>`_
+
+`xyzzy <https://github.com/sociomantic/microbe/wiki/modules---root.js#xyzzy>`_
