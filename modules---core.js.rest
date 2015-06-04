@@ -216,6 +216,20 @@ Gets the last HTML Element of the current object, and wraps it in Microbe.
     µ( _selector ).last();
 
 
+length
+========
+
+Returns the length of Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {String}
+      */
+     
+    µ( _selector ).length;
+
+
 map
 ===
 
@@ -399,3 +413,17 @@ Returns the type of Microbe.
 
     µ.toString();
     µ( _selector ).toString();
+
+
+version
+========
+
+Returns the version of Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {String}
+      */
+     
+    µ( _selector ).version;
