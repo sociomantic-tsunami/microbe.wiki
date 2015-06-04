@@ -3,8 +3,6 @@ Microbe pseudo selector support
 
 full usage descriptions are after the quick reference list
 
-**quick reference support list**
-
 +------------------------+
 |  Supported selectors   |
 +========================+
@@ -63,7 +61,8 @@ full usage descriptions are after the quick reference list
 | :target                |
 +------------------------+
 
-**:checked**
+:checked
+========
 
 .. code:: javascript
 
@@ -74,7 +73,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:checked' );
 
 
-**:contains(text)**
+:contains(text)
+===============
 
 .. code:: javascript
 
@@ -85,7 +85,8 @@ full usage descriptions are after the quick reference list
     µ( 'div:contains(moon)' );
 
 
-**:disabled**
+:disabled
+=========
 
 .. code:: javascript
 
@@ -96,7 +97,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:disabled' );
 
 
-**:empty**
+:empty
+======
 
 .. code:: javascript
 
@@ -107,7 +109,8 @@ full usage descriptions are after the quick reference list
     µ( 'div:empty' );
 
 
-**:enabled**
+:enabled
+========
 
 .. code:: javascript
 
@@ -118,7 +121,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:enabled' );
 
 
-**:even**
+:even
+=====
 
 .. code:: javascript
 
@@ -133,7 +137,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:even' );
 
 
-**:first**
+:first
+======
 
 .. code:: javascript
 
@@ -148,7 +153,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:first' );
 
 
-**:first-child**
+:first-child
+============
 
 .. code:: javascript
 
@@ -159,7 +165,8 @@ full usage descriptions are after the quick reference list
     µ( 'div:first-child' );
 
 
-**:first-of-type**
+:first-of-type
+==============
 
 .. code:: javascript
 
@@ -170,7 +177,8 @@ full usage descriptions are after the quick reference list
     µ( 'div img:first-of-type' );
 
 
-**:focus**
+:focus
+======
 
 .. code:: javascript
 
@@ -181,7 +189,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:focus' );
 
 
-**:gt(X)**
+:gt(X)
+======
 
 .. code:: javascript
 
@@ -193,7 +202,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:gt(2)' );
 
 
-**:has(selector)**
+:has(selector)
+==============
 
 .. code:: javascript
 
@@ -205,7 +215,8 @@ full usage descriptions are after the quick reference list
     µ( 'div:has(.input)' );
 
 
-**:indeterminate**
+:indeterminate
+==============
 
 .. code:: javascript
 
@@ -218,7 +229,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:indeterminate' );
 
 
-**:last**
+:last
+=====
 
 .. code:: javascript
 
@@ -233,7 +245,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:last' );
 
 
-**:last-child**
+:last-child
+===========
 
 .. code:: javascript
 
@@ -244,7 +257,8 @@ full usage descriptions are after the quick reference list
     µ( 'div:last-child' );
 
 
-**:last-of-type**
+:last-of-type
+=============
 
 .. code:: javascript
 
@@ -255,7 +269,8 @@ full usage descriptions are after the quick reference list
     µ( 'div img:last-of-type' );
 
 
-**:link**
+:link
+=====
 
 .. code:: javascript
 
@@ -267,7 +282,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:link' );
 
 
-**:lt(X)**
+:lt(X)
+======
 
 .. code:: javascript
 
@@ -279,7 +295,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:lt(2)' );
 
 
-**:not(S)**
+:not(S)
+=======
 
 .. code:: javascript
 
@@ -291,7 +308,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:not(.home)' );
 
 
-**:nth-child(N)**
+:nth-child(N)
+=============
 
 .. code:: javascript
 
@@ -307,7 +325,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:nth-child(odd)' );
 
 
-**:nth-last-child(N)**
+:nth-last-child(N)
+==================
 
 .. code:: javascript
 
@@ -325,7 +344,8 @@ full usage descriptions are after the quick reference list
     µ( 'a:nth-last-child(odd)' );
 
 
-**:nth-last-of-type(N)**
+:nth-last-of-type(N)
+====================
 
 .. code:: javascript
 
@@ -343,7 +363,8 @@ full usage descriptions are after the quick reference list
     µ( 'div img:nth-last-of-type(odd)' );
 
 
-**:nth-of-type(N)**
+:nth-of-type(N)
+===============
 
 .. code:: javascript
 
@@ -359,7 +380,8 @@ full usage descriptions are after the quick reference list
     µ( 'div img:nth-of-type(odd)' );
 
 
-**:odd**
+:odd
+====
 
 .. code:: javascript
 
@@ -373,7 +395,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:odd' );
 
 
-**:only-of-type**
+:only-of-type
+=============
 
 .. code:: javascript
 
@@ -385,7 +408,8 @@ full usage descriptions are after the quick reference list
     µ( 'div img:only-of-type' );
 
 
-**:root**
+:root
+=====
 
 .. code:: javascript
 
@@ -399,7 +423,8 @@ full usage descriptions are after the quick reference list
     µ( 'input:root' );
 
 
-**:target**
+:target
+=======
 
 .. code:: javascript
 
