@@ -8,7 +8,7 @@ full usage descriptions are after the quick reference list
 +==============================================+
 | `:checked <#checked>`_                       |
 +----------------------------------------------+
-| `:contains(text) <#:containstext>`_          |
+| `:contains(text) <#containstext>`_          |
 +----------------------------------------------+
 | `:disabled <#disabled>`_                     |
 +----------------------------------------------+
