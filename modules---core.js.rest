@@ -1,6 +1,3 @@
-core.js methods
-===============
-
 addClass
 ========
 
