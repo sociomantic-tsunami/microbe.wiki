@@ -349,7 +349,8 @@ Returns all the elements in an array.
     µ( _selector ).toArray();
 
 
-**toggleClass**
+toggleClass
+===========
 
 Removes the class if the elements have it, and adds it if they don't
 
