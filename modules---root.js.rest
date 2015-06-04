@@ -182,21 +182,6 @@ https://en.wikipedia.org/wiki/Xyzzy_(computing)
     µ.noop();
 
 
-toString
-========
-
-Returns the type of Microbe.
-
-.. code:: javascript
-
-    /**
-      * @return  {String}
-      */
-
-    µ.toString();
-    µ( _selector ).toString();
-
-
 toArray
 =======
 
@@ -210,6 +195,21 @@ Returns all the elements in an array.
 
     µ.toArray( obj );
     µ( _selector ).toArray();
+
+
+toString
+========
+
+Returns the type of Microbe.
+
+.. code:: javascript
+
+    /**
+      * @return  {String}
+      */
+
+    µ.toString();
+    µ( _selector ).toString();
 
 
 typeOf
