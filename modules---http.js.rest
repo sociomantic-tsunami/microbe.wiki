@@ -1,7 +1,9 @@
 http.js Methods
 ===============
 
-**http**
+
+http
+====
 
 .. code:: javascript
 
