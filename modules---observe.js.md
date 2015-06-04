@@ -1,7 +1,8 @@
 observe.js Methods
 ==================
 
-**get**
+get
+===
 
 Gets the saved value from each element in the microbe in an array
 
@@ -16,7 +17,8 @@ Gets the saved value from each element in the microbe in an array
     µ( _selector ).get( prop );
 
 
-**observe**
+observe
+=======
 
 Applies a function to an element if it is changed from within microbe
 
@@ -32,7 +34,8 @@ Applies a function to an element if it is changed from within microbe
 
     µ( _selector ).observe( prop, func, [ _once ] );
 
-**Observe Once**
+Observe Once
+============
 
 Applies a function to an element if it is changed from within µ (once)
 
@@ -48,7 +51,8 @@ Applies a function to an element if it is changed from within µ (once)
     µ( _selector ).observeOnce( func, _prop );
 
 
-**set**
+set
+===
 
 Sets the value to the data object in the each element in the microbe 
 
@@ -64,7 +68,8 @@ Sets the value to the data object in the each element in the microbe
     µ( _selector ).set( prop, value );
 
 
-**unobserve**
+unobserve
+=========
 
 Stops watching the data changes of a microbe
 
