@@ -33,6 +33,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `each <https://github.com/sociomantic/microbe/wiki/modules---core.js#each>`_
 
+`emit <https://github.com/sociomantic/microbe/wiki/modules---events.js#emit>`_
+
 `extend <https://github.com/sociomantic/microbe/wiki/modules---core.js#extend>`_
 
 `filter <https://github.com/sociomantic/microbe/wiki/modules---core.js#filter>`_
@@ -56,6 +58,10 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
 
 `merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
+
+`off <https://github.com/sociomantic/microbe/wiki/modules---events.js#off>`_
+
+`on <https://github.com/sociomantic/microbe/wiki/modules---events.js#on>`_
 
 `parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
 
