@@ -1,7 +1,8 @@
 dom.js Methods
 ==============
 
-**append**
+append
+======
 
 Appends an element or elements to the Microbe.  If there is more than one target the next ones are cloned.
 
@@ -16,7 +17,8 @@ Appends an element or elements to the Microbe.  If there is more than one target
     µ( _selector ).append( _el );
 
 
-**insertAfter**
+insertAfter
+===========
 
 Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
 
@@ -33,7 +35,8 @@ Inserts the given element after each of the elements given (or passed through th
     µ( _selector ).insertAfter( _elAfter );
 
 
-**ready**
+ready
+=====
 
 Sets a function to run on window load
 
@@ -48,7 +51,8 @@ Sets a function to run on window load
     µ.ready( _cb );
 
 
-**remove**
+remove
+======
 
 Removes an element or elements from the DOM
 
