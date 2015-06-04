@@ -2,11 +2,11 @@ Microbe pseudo selector support
 ==============================
 
 full usage descriptions are after the quick reference list
-
+ [mixins](https://facebook.github.io/react/docs/reusable-components.html#mixins)
 +------------------------+
 |  Supported selectors   |
 +========================+
-| [[:checked]]           |
+| [:checked](#:checked)  |
 +------------------------+
 | :contains(text)        |
 +------------------------+
