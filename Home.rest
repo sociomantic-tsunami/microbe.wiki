@@ -23,6 +23,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `addClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#addClass>`_
 
+`append <https://github.com/sociomantic/microbe/wiki/modules---dom.js#append>`_
+
 `attr <https://github.com/sociomantic/microbe/wiki/modules---core.js#attr>`_
 
 `children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
@@ -47,6 +49,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
 
+`insertAfter <https://github.com/sociomantic/microbe/wiki/modules---dom.js#insertAfter>`_
+
 `last <https://github.com/sociomantic/microbe/wiki/modules---core.js#last>`_
 
 `map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
@@ -56,6 +60,10 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
 
 `push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
+
+`ready <https://github.com/sociomantic/microbe/wiki/modules---dom.js#ready>`_
+
+`remove <https://github.com/sociomantic/microbe/wiki/modules---dom.js#remove>`_
 
 `removeClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#removeClass>`_
 
