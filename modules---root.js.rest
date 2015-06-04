@@ -1,9 +1,11 @@
 root.js Methods
 ===============
 
-**capitalise**
+capitalise
+==========
 
-**capitalize**
+capitalize
+==========
 
 Capitalizes every word in a string or an array of strings and returns the type that it was given
 
@@ -20,7 +22,8 @@ Capitalizes every word in a string or an array of strings and returns the type t
         µ.capitalise( _strings );
 
 
-**extend**
+extend
+======
 
 Extends a microbe, object, or array with as many objects or arrays as are passed
 
@@ -35,7 +38,8 @@ Extends a microbe, object, or array with as many objects or arrays as are passed
     µ( _selector ).extend( obj1, [ obj2, obj3, ... ] );
 
 
-**identity**
+identity
+========
 
 Returns itself if a value needs to be executed
 
@@ -50,7 +54,8 @@ Returns itself if a value needs to be executed
     µ.identity( value );
 
 
-**isArray**
+isArray
+=======
 
 Checks if the passed object is an array
 
@@ -65,7 +70,8 @@ Checks if the passed object is an array
     µ.isArray( prop );
 
 
-**isEmpty**
+isEmpty
+=======
 
 Checks if the passed object is empty
 
@@ -80,7 +86,8 @@ Checks if the passed object is empty
     µ.isEmpty( obj );
 
 
-**isFunction**
+isFunction
+==========
 
 Checks if the passed parameter is a function
 
@@ -95,7 +102,8 @@ Checks if the passed parameter is a function
     µ.isFunction( obj );
 
 
-**isObject**
+isObject
+========
     
 Checks if the passed parameter is an object
 
@@ -110,7 +118,8 @@ Checks if the passed parameter is an object
     µ.isObject( obj )
 
 
-**isUndefined**
+isUndefined
+===========
 
 .. code:: javascript
 
@@ -124,7 +133,8 @@ Checks if the passed parameter is an object
     µ.isUndefined( obj, parent );
 
 
-**isWindow**
+isWindow
+========
 
 Checks if the passed parameter equals window
 
@@ -139,7 +149,8 @@ Checks if the passed parameter equals window
     µ.isWindow( obj );
 
 
-**merge**
+merge
+=====
 
 Combines microbes or array elements.
 
@@ -157,7 +168,8 @@ Combines microbes or array elements.
     µ( _selector ).merge( _obj );
 
 
-**noop**
+noop
+====
 
 https://en.wikipedia.org/wiki/Xyzzy_(computing)
 
@@ -170,7 +182,8 @@ https://en.wikipedia.org/wiki/Xyzzy_(computing)
     µ.noop();
 
 
-**toString**
+toString
+========
 
 Returns the type of Microbe.
 
@@ -184,7 +197,8 @@ Returns the type of Microbe.
     µ( _selector ).toString();
 
 
-**toArray**
+toArray
+=======
 
 Returns all the elements in an array.
 
@@ -198,7 +212,8 @@ Returns all the elements in an array.
     µ( _selector ).toArray();
 
 
-**typeOf**
+typeOf
+======
 
 Returns the type of the parameter passed to it
 
@@ -213,7 +228,8 @@ Returns the type of the parameter passed to it
     µ.type( obj );
 
 
-**xyzzy**
+xyzzy
+=====
 
 https://en.wikipedia.org/wiki/Xyzzy_(computing)
 
