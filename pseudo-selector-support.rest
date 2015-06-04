@@ -6,7 +6,7 @@ full usage descriptions are after the quick reference list
 +-------------------------------------+
 |  Supported selectors                |
 +=====================================+
-| `:checked <http://www.python.org/>`_|
+| `:checked <#checked>`              _|
 +-------------------------------------+
 | :contains(text)                     |
 +-------------------------------------+
