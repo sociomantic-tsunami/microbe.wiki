@@ -55,7 +55,7 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `html <https://github.com/sociomantic/microbe/wiki/modules---core.js#html>`_
 
-'http <https://github.com/sociomantic/microbe/wiki/modules---http.js#http>`_
+`http <https://github.com/sociomantic/microbe/wiki/modules---http.js#http>`_
 
 `extend <https://github.com/sociomantic/microbe/wiki/modules---root.js#extend>`_
 
