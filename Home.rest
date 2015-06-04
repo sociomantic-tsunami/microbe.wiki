@@ -22,29 +22,54 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 
 `addClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#addClass>`_
+
 `attr <https://github.com/sociomantic/microbe/wiki/modules---core.js#attr>`_
+
 `children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
+
 `css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
+
 `each <https://github.com/sociomantic/microbe/wiki/modules---core.js#each>`_
+
 `extend <https://github.com/sociomantic/microbe/wiki/modules---core.js#extend>`_
+
 `filter <https://github.com/sociomantic/microbe/wiki/modules---core.js#filter>`_
+
 `find <https://github.com/sociomantic/microbe/wiki/modules---core.js#find>`_
+
 `first <https://github.com/sociomantic/microbe/wiki/modules---core.js#first>`_
+
 `getParentIndex <https://github.com/sociomantic/microbe/wiki/modules---core.js#getParentIndex>`_
+
 `hasClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#hasClass>`_
+
 `html <https://github.com/sociomantic/microbe/wiki/modules---core.js#html>`_
+
 `indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
+
 `last <https://github.com/sociomantic/microbe/wiki/modules---core.js#last>`_
+
 `map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
+
 `merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
+
 `parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
+
 `push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
+
 `removeClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#removeClass>`_
+
 `root <https://github.com/sociomantic/microbe/wiki/modules---core.js#root>`_
+
 `selector <https://github.com/sociomantic/microbe/wiki/modules---core.js#selector>`_
+
 `splice <https://github.com/sociomantic/microbe/wiki/modules---core.js#splice>`_
+
 `text <https://github.com/sociomantic/microbe/wiki/modules---core.js#text>`_
+
 `toArray <https://github.com/sociomantic/microbe/wiki/modules---core.js#toArray>`_
+
 `toggleClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#toggleClass>`_
+
 `toString <https://github.com/sociomantic/microbe/wiki/modules---core.js#toString>`_
 
