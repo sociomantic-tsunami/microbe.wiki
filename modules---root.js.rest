@@ -74,6 +74,29 @@ Returns itself if a value needs to be executed
     µ.identity( value );
 
 
+insertStyle
+===========
+
+builds a style tag for the given selector/ media query.  Reference to the style tag 
+and object is saved in µ.__customCSSRules[ selector ][ media ]. next rule with the 
+same selector combines the old and new rules and overwrites the contents
+
+.. code:: javascript
+
+
+    /**
+     * @param {String}              selector            selector to apply it to
+     * @param {String or Object}    cssObj              css object.
+     * @param {String}              media               media query
+     *
+     * @return {Microbe or Style }
+     */
+
+    µ.insertStyle( selector, cssObj );
+    µ.insertStyle( selector, media );
+    µ.insertStyle( selector, cssObj, media );
+
+
 isArray
 =======
 
@@ -238,6 +261,33 @@ is excecuted
      */
 
     µ.poll( _func, _success, _error, timeout, interval );
+
+
+removeStyle
+===========
+
+Removes a microbe added style tag for the given selector/ media query. If the 
+properties array is passed, rules are removed individually.  If properties is set 
+to 'all' or true, all tags for this selector are removed.  The media query can also be
+passed as the second variable
+
+.. code:: javascript
+
+    /**
+     * @param {String}              selector            selector to apply it to
+     * @param {String Array}        properties          css properties to remove
+     *                                                  'all' to remove all selector tags
+     *                                                  string as media query
+     * @param {String}              media               media query
+     *
+     * @return {Boolean}
+     */
+
+    µ.removeStyle( selector )
+    µ.removeStyle( selector, true )
+    µ.removeStyle( selector, 'all' )
+    µ.removeStyle( selector, media )
+    µ.removeStyle( selector, properties, media )
 
 
 toArray
