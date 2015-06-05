@@ -20,12 +20,14 @@ Adds the passed class to the current element(s).
 attr
 ====
 
-Changes the attribute by writing the given property and value to the supplied elements. (properties should be supplied in javascript format). If the value is omitted, simply returns the current attribute value of the element.
+Changes the attribute by writing the given property and value to the supplied elements.  
+If the value is omitted, simply returns the current attribute value of the element. 
+Attributes can be bulk added by passing an object (property: value)
 
 .. code:: javascript
 
     /**
-      * @param   {String}            _attribute          attribute name
+      * @param   {String, Object}    _attribute          attribute name
       * @param   {String}            _value              attribute value (optional)
       * 
       * @return  {Microbe, Array}
