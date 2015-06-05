@@ -6,7 +6,7 @@ Adds the passed class to the current element(s).
 .. code:: javascript
 
     /**
-      * @param   {String Array}      _class              class to add.  this accepts 
+      * @param   {String, Array}      _class              class to add.  this accepts 
       *                                                  strings and array of strings.  
       *                                                  the strings can be a class or 
       *                                                  classes seperated with spaces
@@ -28,7 +28,7 @@ Changes the attribute by writing the given property and value to the supplied el
       * @param   {String}            _attribute          attribute name
       * @param   {String}            _value              attribute value (optional)
       * 
-      * @return  {Microbe or Array}
+      * @return  {Microbe, Array}
       */
 
     µ( _selector ).attr( _attribute, [ _value ] );
@@ -257,10 +257,10 @@ Combines microbes or array elements.
 .. code:: javascript
 
     /**
-      * @param  {Object or Array}        first               first array or array-like object
-      * @param  {Object or Array}        second              second array or array-like object
+      * @param  {Object, Array}        first               first array or array-like object
+      * @param  {Object, Array}        second              second array or array-like object
       * 
-      * @return {Object or Array}                            combined arr or obj (based off first)
+      * @return {Object, Array}                            combined arr or obj (based off first)
       */
      
     µ.merge( _obj, _obj2 );
@@ -306,7 +306,7 @@ Method removes the given class from the current object or the given element.
 .. code:: javascript
 
     /** 
-      * @param   {String Array}      _class              class to remove.  this accepts 
+      * @param   {String, Array}      _class              class to remove.  this accepts 
       *                                                  strings and array of strings.  
       *                                                  the strings can be a class or 
       *                                                  classes seperated with spaces
@@ -369,7 +369,7 @@ Changes the inner text to the supplied string. If the value is omitted, simply r
     /**
       * @param   {String}            _value              Text value (optional)
       * 
-      * @return  {Microbe or Array}
+      * @return  {Microbe, Array}
       */
 
     µ( _selector ).text( [ _value ] );
