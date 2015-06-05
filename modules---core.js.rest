@@ -176,14 +176,14 @@ Checks if the current object or the given element has the given class
 html
 ====
 
-Changes the innerHtml to the supplied string.  If the value is omitted, simply returns the current inner html value of the element.
+Changes the innerHtml to the supplied string or microbe.  If the value is omitted, simply returns the current inner html value of the element.
 
 .. code:: javascript
 
     /** 
-      * @param   {String}            _value              html value (optional)
+      * @param   {Microbe, String}            _value              html value (optional)
       * 
-      * @return  {Microbe or Array}
+      * @return  {Microbe, Array}
       */
 
     µ( _selector ).html( [ _value ] );
