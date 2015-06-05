@@ -32,6 +32,22 @@ Inserts the given element after each of the elements given (or passed through th
     µ( _selector ).insertAfter( _elAfter );
 
 
+prepend
+=======
+
+Prepends an element or elements to the Microbe.  If there is more than one target the next ones are cloned.
+
+.. code:: javascript
+
+    /**
+      * @param   {Element, Array, Microbe}  _el           element(s) to prepend
+      *
+      * @return  {Microbe}
+      */
+
+    µ( _selector ).prepend( _el );
+
+
 ready
 =====
 
