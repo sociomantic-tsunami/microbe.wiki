@@ -4,7 +4,8 @@ capitalise
 capitalize
 ==========
 
-Capitalizes every word in a string or an array of strings and returns the type that it was given
+Capitalizes every word in a string or an array of strings and returns 
+the type that it was given
 
 .. code:: javascript
 
@@ -17,6 +18,28 @@ Capitalizes every word in a string or an array of strings and returns the type t
         µ.capitalize( _strings );
 
         µ.capitalise( _strings );
+
+
+debounce
+========
+
+Returns a function, that, as long as it continues to be invoked, will not
+be triggered. The function will be called after it stops being called for
+[[wait]] milliseconds. If `immediate` is passed, trigger the function on
+the leading edge, instead of the trailing.
+
+.. code:: javascript
+
+    /**
+     * @param  {Function}           _func               function to meter
+     * @param  {Number}             wait                milliseconds to wait
+     * @param  {Any}                immediate           run function at the start
+     *                                                  of the timeout
+     *
+     * @return {Function}
+     */
+
+    µ.debounce( _func, wait, [ immediate ] );
 
 
 extend
@@ -193,6 +216,28 @@ returns a function that can only be run once
      */
 
     var _func = µ.once( _func );
+
+
+poll
+====
+
+checks a passed function for true every [[interval]] milliseconds.  when true, 
+it will run _success, if [[timeout[[]] is reached without a success,_error 
+is excecuted
+
+.. code:: javascript
+
+    /**
+     * @param {Function}      _func                         function to check for true
+     * @param {Function}      _success                      function to run on success
+     * @param {Function}      _error                        function to run on error
+     * @param {Number}        timeout                       time (in ms) to stop polling
+     * @param {Number}        interval                      time (in ms) in between polling
+     *
+     * @return {Function}
+     */
+
+    µ.poll( _func, _success, _error, timeout, interval );
 
 
 toArray
