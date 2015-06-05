@@ -179,6 +179,22 @@ https://en.wikipedia.org/wiki/Xyzzy_(computing)
     µ.noop();
 
 
+once
+====
+
+returns a function that can only be run once
+
+.. code:: javascript
+
+    /**
+     * @param {Function}      _func                         function to run once
+     *
+     * @return {Function}
+     */
+
+    var _func = µ.once( _func );
+
+
 toArray
 =======
 
