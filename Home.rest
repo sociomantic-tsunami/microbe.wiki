@@ -95,6 +95,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `on <https://github.com/sociomantic/microbe/wiki/modules---events.js#on>`_
 
+`once <https://github.com/sociomantic/microbe/wiki/modules---root.js#once>`_
+
 `parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
 
 `push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
