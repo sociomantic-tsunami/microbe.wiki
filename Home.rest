@@ -35,6 +35,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
 
+`debounce <https://github.com/sociomantic/microbe/wiki/modules---root.js#debounce>`_
+
 `each <https://github.com/sociomantic/microbe/wiki/modules---core.js#each>`_
 
 `emit <https://github.com/sociomantic/microbe/wiki/modules---events.js#emit>`_
@@ -64,6 +66,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
 
 `insertAfter <https://github.com/sociomantic/microbe/wiki/modules---dom.js#insertAfter>`_
+
+`insertStyle <https://github.com/sociomantic/microbe/wiki/modules---root.js#insertStyle>`_
 
 `isArray <https://github.com/sociomantic/microbe/wiki/modules---root.js#isArray>`_
 
@@ -99,6 +103,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
 
+`poll <https://github.com/sociomantic/microbe/wiki/modules---root.js#poll>`_
+
 `push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
 
 `ready <https://github.com/sociomantic/microbe/wiki/modules---dom.js#ready>`_
@@ -106,6 +112,10 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `remove <https://github.com/sociomantic/microbe/wiki/modules---dom.js#remove>`_
 
 `removeClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#removeClass>`_
+
+`removeStyle <https://github.com/sociomantic/microbe/wiki/modules---root.js#removeStyle>`_
+
+`removeStyles <https://github.com/sociomantic/microbe/wiki/modules---root.js#removeStyles>`_
 
 `root <https://github.com/sociomantic/microbe/wiki/modules---core.js#root>`_
 
