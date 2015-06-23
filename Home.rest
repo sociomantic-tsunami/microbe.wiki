@@ -33,6 +33,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
 
+`childrenFlat <https://github.com/sociomantic/microbe/wiki/modules---core.js#childrenFlat>`_
+
 `css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
 
 `debounce <https://github.com/sociomantic/microbe/wiki/modules---root.js#debounce>`_
@@ -124,6 +126,10 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 `selector <https://github.com/sociomantic/microbe/wiki/modules---core.js#selector>`_
 
 `set <https://github.com/sociomantic/microbe/wiki/modules---observe.js#set>`_
+
+`siblings <https://github.com/sociomantic/microbe/wiki/modules---core.js#siblings>`_
+
+`siblingsFlat <https://github.com/sociomantic/microbe/wiki/modules---core.js#siblingsFlat>`_
 
 `splice <https://github.com/sociomantic/microbe/wiki/modules---core.js#splice>`_
 
