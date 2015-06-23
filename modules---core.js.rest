@@ -39,7 +39,7 @@ Attributes can be bulk added by passing an object (property: value)
 children
 ========
 
-Gets an array of all the given elements children
+Gets an array of microbes of each element's children
 
 .. code:: javascript
 
@@ -48,6 +48,20 @@ Gets an array of all the given elements children
       */ 
 
     µ( _selector ).children();
+
+
+childrenFlat
+========
+
+Gets a microbe of all children of all element's given
+
+.. code:: javascript
+
+    /**
+      * @return {Microbe} combined children
+      */ 
+
+    µ( _selector ).childrenFlat();
 
 
 css
@@ -345,6 +359,34 @@ Returns the CSS selector for a microbe.
       */
 
     µ( _selector ).selector();
+
+
+siblings
+========
+
+Gets an array of microbes of all element's siblings
+
+.. code:: javascript
+
+    /**
+      * @return {Array} array of microbes
+      */ 
+
+    µ( _selector ).siblings();
+
+
+siblingsFlat
+============
+
+Gets a microbe of all siblings of all element's given
+
+.. code:: javascript
+
+    /**
+      * @return {Microbe} combined siblings
+      */ 
+
+    µ( _selector ).siblingsFlat();
 
 
 splice
