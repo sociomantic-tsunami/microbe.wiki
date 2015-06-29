@@ -195,15 +195,15 @@ Checks if the passed parameter equals window
 merge
 =====
 
-Combines microbes or array elements.
+Combines microbes, arrays, and/or array-like objects.
 
 .. code:: javascript
 
     /**
-      * @param  {Object or Array}        first               first array or array-like object
-      * @param  {Object or Array}        second              second array or array-like object
-      * 
-      * @return {Object or Array}                            combined arr or obj (based off first)
+     * @param {Mixed} first               first object _{Array-like Object or Array}_
+     * @param {Mixed} second              second object _{Array-like Object or Array}_
+     *
+     * @return {Mixed} combined reference array or array-like object (based off first)
       */
      
     µ.merge( _obj, _obj2 );
