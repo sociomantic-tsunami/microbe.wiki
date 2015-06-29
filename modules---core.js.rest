@@ -142,7 +142,7 @@ Finds a child element with the given selector inside the scope of the current mi
     /**
      * @param  {String}             selector            selector to search for
      *
-     * @return {Microbe}
+     * @return {Microbe} new microbe containing only the found children values
      */
 
     µ( _selector ).find( selector );
@@ -156,7 +156,7 @@ Gets the first HTML Element of the current object, and wraps it in Microbe.
 .. code:: javascript
 
     /**
-      * @return  {Microbe}
+      * @return  {Microbe} new microbe containing only the first value
       */
 
     µ( _selector ).first();
@@ -170,7 +170,7 @@ Gets the index of the item in it's parentNode's children array
 .. code:: javascript
 
     /**
-      * @return {Array}                       array of indexes
+      * @return {Array} array of index values
       */
 
     µ( _selector ).getParentIndex();
@@ -186,7 +186,7 @@ Checks if the current object or the given element has the given class
     /**
       * @param   {String}            _class              class to check
       * 
-      * @return  {Microbe}
+      * @return  {Array} Array of Boolean values
       */
 
     µ( _selector ).hasClass( _class );
@@ -202,7 +202,8 @@ Changes the innerHtml to the supplied string or microbe.  If the value is omitte
     /** 
       * @param   {Microbe, String}            _value              html value (optional)
       * 
-      * @return  {Microbe, Array}
+      * @return {Microbe} reference to original microbe (set)
+      * @return {Array}  array of values (get)
       */
 
     µ( _selector ).html( [ _value ] );
@@ -218,7 +219,7 @@ Returns the index of an element in this microbe
     /**
       * @param {Element}             _el                 element to check 
       * 
-      * @return {Number}
+      * @return {Number} index value of the element inside this microbe
       */
 
     µ( _selector ).indexOf( _el );
@@ -232,7 +233,7 @@ Gets the last HTML Element of the current object, and wraps it in Microbe.
 .. code:: javascript
 
     /**
-      * @return  {Microbe}
+      * @return  {Microbe} new microbe containing only the last value
       */
 
     µ( _selector ).last();
@@ -262,7 +263,7 @@ Native map function
     /**
       * @param  {Function}           callback            function to apply to all element
       * 
-      * @return {Array}                                  array of callback returns  
+      * @return {Array} value array of callback returns 
       */
 
     µ( _selector ).map( callback );
