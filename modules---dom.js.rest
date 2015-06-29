@@ -8,7 +8,7 @@ Appends an element or elements to the Microbe.  If there is more than one target
     /**
       * @param {Element Array or Microbe}  _el           element(s) to append
       *
-      * @return {Microbe} reference to the original microbe
+      * @return {Microbe} new microbe filled with the inserted content
       */
 
     µ( _selector ).append( _el );
@@ -72,7 +72,7 @@ Removes an element or elements from the DOM
 .. code:: javascript
 
     /** 
-      * @return {Microbe}
+      * @return {Microbe} reference to original microbe
       */ 
 
     µ( _selector ).remove();
