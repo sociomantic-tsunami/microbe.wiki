@@ -30,7 +30,8 @@ Attributes can be bulk added by passing an object (property: value)
       * @param   {String, Object}    _attribute          attribute name
       * @param   {String}            _value              attribute value (optional)
       * 
-      * @return  {Microbe, Array}
+      * @return {Microbe} reference to original microbe (set)
+      * @return {Array}   array of values (get)
       */
 
     µ( _selector ).attr( _attribute, [ _value ] );
@@ -44,7 +45,7 @@ Gets an array of microbes of each element's children
 .. code:: javascript
 
     /**
-      * @return {Array}                                  array of microbes
+      * @return {Array}  array of microbes (value)
       */ 
 
     µ( _selector ).children();
@@ -58,7 +59,7 @@ Gets a microbe of all children of all element's given
 .. code:: javascript
 
     /**
-      * @return {Microbe} combined children
+      * @return {Microbe} value array of combined children
       */ 
 
     µ( _selector ).childrenFlat();
@@ -75,7 +76,8 @@ Changes the CSS by writing the given property and value inline to the supplied e
       * @param   {String}            _attribute          css property
       * @param   {String}            _value              css value (optional)
       * 
-      * @return  {Microbe or Array}
+      * @return {Microbe} reference to original microbe (set)
+      * @return {Array}  array of values (get)
       */
 
     µ( _selector ).css( _property, [ _value ] );
@@ -91,7 +93,7 @@ Iterates through all the elements an execute the function on each of them
     /**
       * @param  {Function}           _callback           function to apply to each item
       * 
-      * @return {Array}
+      * @return {Microbe} reference to original microbe
       */
 
     µ( _selector ).each( _callback( item, index ){} );
@@ -105,7 +107,8 @@ Extends a microbe, object, or array with as many objects or arrays as are passed
 .. code:: javascript
 
     /**
-      * @return {Object}
+      * @return _Object_ reference to this (microbe) or the first 
+      *                     object passed (root)
       */
 
     µ.extend( obj1, obj2, [ obj3, ... ] );
@@ -123,7 +126,7 @@ Filters a microbe by the given given selector string
     /**
      * @param  {String}             filter            selector to filter by
      *
-     * @return {Microbe}
+     * @return {Microbe} new microbe containing only the filtered values
      */
 
     µ( _selector ).filter( filter );
