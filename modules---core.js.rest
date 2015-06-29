@@ -272,15 +272,15 @@ Native map function
 merge
 =====
 
-Combines microbes or array elements.
+Combines microbes, arrays, and/or array-like objects.
 
 .. code:: javascript
 
     /**
-      * @param  {Object, Array}        first               first array or array-like object
-      * @param  {Object, Array}        second              second array or array-like object
-      * 
-      * @return {Object, Array}                            combined arr or obj (based off first)
+     * @param {Mixed} first               first object _{Array-like Object or Array}_
+     * @param {Mixed} second              second object _{Array-like Object or Array}_
+     *
+     * @return {Mixed} combined reference array or array-like object (based off first)
       */
      
     µ.merge( _obj, _obj2 );
@@ -296,7 +296,7 @@ Sets all elements in µ to their parent nodes
 .. code:: javascript
 
     /**
-      * @return {Microbe}
+      * @return {Microbe} new microbe containing parent elements (index-preserved)
       */
 
     µ( _selector ).parent();
@@ -312,7 +312,7 @@ Adds a new element to a microbe
     /**
       * @param  {Element}            _el                 element to add
       *      
-      * @return {Microbe}                            
+      * @return {Microbe} reference of original microbe, with the new element added              
       */ 
 
     µ( _selector ).push( element );
@@ -331,7 +331,7 @@ Method removes the given class from the current object or the given element.
       *                                                  the strings can be a class or 
       *                                                  classes seperated with spaces
       * 
-      * @return  {Microbe}
+      * @return  {Microbe} reference of the original microbe
       */
 
     µ( _selector ).removeClass( _class );
@@ -345,7 +345,7 @@ Returns the root elements of the document
 .. code:: javascript
 
     /** 
-      * @return  {Microbe}
+      * @return  {Microbe} new microbe containing only the root document element
       */
 
     µ( _selector ).root();
@@ -359,7 +359,7 @@ Returns the CSS selector for a microbe.
 .. code:: javascript
 
     /**
-      * @return {String}                                  combined selectors
+      * @return {String} combined selector string
       */
 
     µ( _selector ).selector();
@@ -373,7 +373,7 @@ Gets an array of microbes of all element's siblings
 .. code:: javascript
 
     /**
-      * @return {Array} array of microbes
+      * @return {Array} array of microbes (value)
       */ 
 
     µ( _selector ).siblings();
@@ -387,7 +387,7 @@ Gets a microbe of all siblings of all element's given
 .. code:: javascript
 
     /**
-      * @return {Microbe} combined siblings
+      * @return {Microbe} value array of combined siblings
       */ 
 
     µ( _selector ).siblingsFlat();
@@ -401,7 +401,7 @@ Native splice wrapped in a microbe
 .. code:: javascript
 
     /**     
-      * @return {Microbe}                                  
+      * @return {Microbe} new microbe of the remaining elements
       */ 
 
     µ( _selector ).splice( _start, _end );
@@ -417,7 +417,8 @@ Changes the inner text to the supplied string. If the value is omitted, simply r
     /**
       * @param   {String}            _value              Text value (optional)
       * 
-      * @return  {Microbe, Array}
+     * @return {Microbe} reference to original microbe (set)
+     * @return {Array}  array of values (get)
       */
 
     µ( _selector ).text( [ _value ] );
@@ -441,14 +442,14 @@ Returns all the elements in an array.
 toggleClass
 ===========
 
-Removes the class if the elements have it, and adds it if they don't
+Adds or removes a class on the current element, depending on whether it has it already.
 
 .. code:: javascript
 
     /**
       * @param   {String}            _class              class to add
       * 
-      * @return  {Microbe}
+      * @return {Microbe} reference of the original microbe
       */
 
     µ( _selector ).toggleClass( _class );
@@ -462,7 +463,7 @@ Returns the type of Microbe.
 .. code:: javascript
 
     /**
-      * @return  {String}
+      * @return  {String} type string
       */
 
     µ.toString();
