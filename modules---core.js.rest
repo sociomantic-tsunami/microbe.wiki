@@ -11,7 +11,7 @@ Adds the passed class to the current element(s).
       *                                                  the strings can be a class or 
       *                                                  classes seperated with spaces
       *
-      * @return  {Microbe}
+      * @return  {Microbe} reference to original microbe
       */
 
     µ( _selector ).addClass( _class );
