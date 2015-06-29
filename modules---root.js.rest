@@ -12,7 +12,7 @@ the type that it was given
     /**
       * @param  {String or Array}        text                string(s) to capitalize
       * 
-      * @return {String or Array}                            capitalized string(s)
+      * @return {String or Array}        capitalized string(s) values _{String or Array}_
       */
      
         µ.capitalize( _strings );
@@ -89,7 +89,7 @@ same selector combines the old and new rules and overwrites the contents
      * @param {String or Object}    cssObj              css object.
      * @param {String}              media               media query
      *
-     * @return {Microbe or Style }
+     * @return {Microbe or Style}   reference to the appropriate style object
      */
 
     µ.insertStyle( selector, cssObj );
