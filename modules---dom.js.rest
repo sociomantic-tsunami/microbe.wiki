@@ -6,9 +6,9 @@ Appends an element or elements to the Microbe.  If there is more than one target
 .. code:: javascript
 
     /**
-      * @param   {Element Array or Microbe}  _el           element(s) to append
+      * @param {Element Array or Microbe}  _el           element(s) to append
       *
-      * @return  {Microbe}
+      * @return {Microbe} reference to the original microbe
       */
 
     µ( _selector ).append( _el );
@@ -17,7 +17,7 @@ Appends an element or elements to the Microbe.  If there is more than one target
 insertAfter
 ===========
 
-Inserts the given element after each of the elements given (or passed through this). if it is an elemnet it is wrapped in a microbe object.  if it is a string it is created
+Inserts the given element after each of the elements passed through this. if it is an element it is wrapped in a microbe object.  if it is a string it is created
 
 .. code:: javascript
 
@@ -26,7 +26,7 @@ Inserts the given element after each of the elements given (or passed through th
       * 
       * @param  {Object or String}   _elAfter            element to insert
       * 
-      * @return {Microbe}
+      * @return {Microbe} new microbe filled with the inserted content
       */
 
     µ( _selector ).insertAfter( _elAfter );
@@ -42,7 +42,7 @@ Prepends an element or elements to the Microbe.  If there is more than one targe
     /**
       * @param   {Element, Array, Microbe}  _el           element(s) to prepend
       *
-      * @return  {Microbe}
+      * @return  {Microbe} new microbe filled with the inserted content
       */
 
     µ( _selector ).prepend( _el );
