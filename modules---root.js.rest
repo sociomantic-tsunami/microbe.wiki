@@ -192,6 +192,21 @@ Checks if the passed parameter equals window
     µ.isWindow( obj );
 
 
+matches
+=======
+
+checks element an to see if they match a given css selector
+
+.. code:: javascript
+
+    /**
+     * @param  {Mixed} el element, microbe, or array of elements to match
+     *
+     * @return _Booblean_ matches or not
+     */
+    µ.matches( el, selector )
+
+
 merge
 =====
 
