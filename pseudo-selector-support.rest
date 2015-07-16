@@ -6,6 +6,10 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 |  Supported selectors                         |
 +==============================================+
+| `:any-link <#any-link>`_                     |
++----------------------------------------------+
+| `:blank <#blank>`_                           |
++----------------------------------------------+
 | `:checked <#checked>`_                       |
 +----------------------------------------------+
 | `:contains(text) <#containstext>`_           |
@@ -61,6 +65,28 @@ full usage descriptions are after the quick reference list
 | `:target <#target>`_                         |
 +----------------------------------------------+
 
+:any-link
+=========
+
+.. code:: javascript
+
+    /**
+     * match elements that act as the source anchors of hyperlinks
+     */
+    µ( '*:any-link' );
+
+
+:blank
+======
+
+.. code:: javascript
+
+    /**
+     * matches elements that only contain content which consists of whitespace
+     */
+    µ( 'input:blank' )
+
+
 :checked
 ========
 
@@ -71,6 +97,22 @@ full usage descriptions are after the quick reference list
       */
 
     µ( 'input:checked' );
+
+
+:column
+=======
+
+..code:: javascript
+
+    /**
+     * filters for columns with a supplied selector
+     *
+     * @param {Microbe} _el microbe to be filtered
+     * @param {String} _var string to search for
+     *
+     * @return _Microbe_
+     */
+    µ( '.className:column' )
 
 
 :contains(text)
