@@ -116,7 +116,7 @@ full usage descriptions are after the quick reference list
 :column
 =======
 
-..code:: javascript
+.. code:: javascript
 
     /**
      * filters for columns with a supplied selector
