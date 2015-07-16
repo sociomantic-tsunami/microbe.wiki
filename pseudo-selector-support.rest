@@ -1,3 +1,4 @@
+
 Microbe pseudo selector support
 ==============================
 
@@ -54,10 +55,6 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:lt(X) <#ltx>`_                             |
 +----------------------------------------------+
-| `:nth-last-child(N) <#nth-last-childN>`_     |
-+----------------------------------------------+
-| `:nth-last-of-type(N) <#nth-last-of-typeN>`_ |
-+----------------------------------------------+
 | `:last-of-type <#last-of-type>`_             |
 +----------------------------------------------+
 | `:link <#link>`_                             |
@@ -70,11 +67,35 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:nth-child(N) <#nth-childN>`_               |
 +----------------------------------------------+
+| `:nth-column(N) <#nth-columnN>`_             |
++----------------------------------------------+
+| `:nth-last-child(N) <#nth-last-childN>`_     |
++----------------------------------------------+
+| `:nth-last-column(N) <#nth-last-columnN>`_   |
++----------------------------------------------+
+| `:nth-last-match(N) <#nth-last-matchN>`_     |
++----------------------------------------------+
+| `:nth-last-of-type(N) <#nth-last-of-typeN>`_ |
++----------------------------------------------+
 | `:nth-of-type(N) <#nth-of-typeN>`_           |
++----------------------------------------------+
+| `:nth-match(N) <#nth-matchN>`_               |
 +----------------------------------------------+
 | `:odd <#odd>`_                               |
 +----------------------------------------------+
 | `:only-of-type <#only-of-type>`_             |
++----------------------------------------------+
+| `:optional <#optional>`_                     |
++----------------------------------------------+
+| `:out-of-range <#out-of-range>`_             |
++----------------------------------------------+
+| `:parent <#parent>`_                         |
++----------------------------------------------+
+| `:read-only <#read-only>`_                   |
++----------------------------------------------+
+| `:read-write <#read-write>`_                 |
++----------------------------------------------+
+| `:required <#required>`_                     |
 +----------------------------------------------+
 | `:root <#root>`_                             |
 +----------------------------------------------+
@@ -89,6 +110,7 @@ full usage descriptions are after the quick reference list
     /**
      * match elements that act as the source anchors of hyperlinks
      */
+    
     µ( '*:any-link' );
 
 
@@ -100,6 +122,7 @@ full usage descriptions are after the quick reference list
     /**
      * matches elements that only contain content which consists of whitespace
      */
+    
     µ( 'input:blank' )
 
 
@@ -128,6 +151,7 @@ full usage descriptions are after the quick reference list
      *
      * @return _Microbe_
      */
+    
     µ( '.className:column' )
 
 
@@ -151,6 +175,7 @@ full usage descriptions are after the quick reference list
     /**
      * selects all inputs and select boxes that are checked by default
      */
+    
     µ( 'input:default' )
 
 
@@ -174,6 +199,7 @@ full usage descriptions are after the quick reference list
     /**
      * match elements by its directionality based on the document language
      */
+    
     µ( 'div:dir(ltr)' )
 
 
@@ -186,7 +212,9 @@ full usage descriptions are after the quick reference list
      * returns all elements that are drop targets. HTML has a dropzone
      * attribute which specifies that an element is a drop target.
      */
+    
     µ( 'div:drop' )
+    µ( 'div:drop(active)' )
 
 
 :empty
@@ -330,6 +358,7 @@ full usage descriptions are after the quick reference list
      * select the elements with a value inside the specified range.  
      * based off of the min and max attributes declared in the tag
      */
+    
     µ( 'input:in-range' )
 
 
@@ -341,6 +370,8 @@ full usage descriptions are after the quick reference list
     /**
      * match the elements based on the document language.  accepts wildcard characters
      */
+    
+    µ( 'div:lang(gb-en)' )
     µ( 'div:lang(*-en)' )
 
 
@@ -406,6 +437,7 @@ full usage descriptions are after the quick reference list
      * returns all link tags that go to local links. If specified a depth
      * filter can be added
      */
+    
     µ( 'a:local-link' )
     µ( 'a:local-link(2)' )
 
@@ -432,7 +464,9 @@ full usage descriptions are after the quick reference list
     /**
      * returns elements that match any selectors
      */
-     µ( 'div:matches(.example1, .example2)' )
+    
+    µ( 'div:matches(.example1)' )
+    µ( 'div:matches(.example1, .example2)' )
 
 
 :not(S)
@@ -442,9 +476,11 @@ full usage descriptions are after the quick reference list
 
     /** 
       * Removes elements from an existing matched set that match the 
-      * selector inside the parameter of :not().
+      * selector inside the parameter of :not(). As per
+      * CSS4 spec, this accepts complex selectors seperated with a comma
       */
 
+    µ( 'a:not(.home,.away)' );
     µ( 'a:not(.home)' );
 
 
@@ -465,6 +501,23 @@ full usage descriptions are after the quick reference list
     µ( 'a:nth-child(odd)' );
 
 
+:nth-column(n)
+=============
+
+.. code:: javascript
+
+    /** 
+      * Selects columns based on a simple provided algebraic expression 
+      * (e.g. "2n" or "4n-1"). Can do things like select even/odd 
+      * columns, "every third", "the first five", etc.
+      */
+
+    µ( 'a:nth-column(2)' );
+    µ( 'a:nth-column(3n+1)' );
+    µ( 'a:nth-column(even)' );
+    µ( 'a:nth-column(odd)' );
+
+
 :nth-last-child(N)
 ==================
 
@@ -477,11 +530,46 @@ full usage descriptions are after the quick reference list
       * expression (e.g. "2n" or "4n-1"). Can do things like select 
       * even/odd elements, "every third", "the first five", etc.
       */
-
     µ( 'a:nth-last-child(2)' );
     µ( 'a:nth-last-child(3n+1)' );
     µ( 'a:nth-last-child(even)' );
     µ( 'a:nth-last-child(odd)' );
+
+
+:nth-last-column(N)
+==================
+
+.. code:: javascript
+
+    /** 
+      * works exactly as :nth-column(N), but starts from the bottom
+      *
+      * Selects columns based on a simple provided algebraic 
+      * expression (e.g. "2n" or "4n-1"). Can do things like select 
+      * even/odd columns, "every third", "the first five", etc.
+      */
+    µ( 'a:nth-last-column(2)' );
+    µ( 'a:nth-last-column(3n+1)' );
+    µ( 'a:nth-last-column(even)' );
+    µ( 'a:nth-last-column(odd)' );
+
+
+:nth-last-match(N)
+==================
+
+.. code:: javascript
+
+    /** 
+      * works exactly as :nth-match(N), but starts from the bottom
+      *
+      * Selects elements based on a simple provided algebraic 
+      * expression (e.g. "2n" or "4n-1"). Can do things like select 
+      * even/odd elements, "every third", "the first five", etc.
+      */
+    µ( 'a:nth-last-match(2)' );
+    µ( 'a:nth-last-match(3n+1)' );
+    µ( 'a:nth-last-match(even)' );
+    µ( 'a:nth-last-match(odd)' );
 
 
 :nth-last-of-type(N)
@@ -496,11 +584,26 @@ full usage descriptions are after the quick reference list
       * algebraic expression (e.g. "2n" or "4n-1"). Can do things like 
       * select even/odd elements, "every third", "the first five", etc.
       */
-
     µ( 'a:nth-last-of-type(2)' );
     µ( 'a:nth-last-of-type(3n+1)' );
     µ( 'a:nth-last-of-type(even)' );
     µ( 'div img:nth-last-of-type(odd)' );
+
+
+:nth-match(N)
+==================
+
+.. code:: javascript
+
+    /** 
+      * Selects elements based on a simple provided algebraic 
+      * expression (e.g. "2n" or "4n-1"). Can do things like select 
+      * even/odd elements, "every third", "the first five", etc.
+      */
+    µ( 'a:nth-match(2)' );
+    µ( 'a:nth-match(3n+1)' );
+    µ( 'a:nth-match(even)' );
+    µ( 'a:nth-match(odd)' );
 
 
 :nth-of-type(N)
@@ -546,6 +649,72 @@ full usage descriptions are after the quick reference list
       */
 
     µ( 'div img:only-of-type' );
+
+
+:optional
+=========
+
+    /**
+     * returns all optional elements
+     */
+    
+    µ( 'input:optional' )
+
+
+:out-of-range
+=============
+
+.. code:: javascript
+
+    /**
+     * select the elements with a value outside the specified range.  
+     * based off of the min and max attributes declared in the tag
+     */
+    
+    µ( 'input:out-of-range' )
+
+
+:parent
+=======
+
+..code:: javascript
+
+    /**
+     * returns the parents of an _el match.
+     * normally triggered using the ! selector
+     */
+    µ( 'div!' )
+    µ( 'div:parent' )
+
+
+:read-only
+==========
+
+    /**
+     * user-non-alterable content
+     */
+
+    µ( 'input:read-only' )
+
+
+:read-write
+===========
+
+    /**
+     * user-alterable content
+     */
+
+    µ( 'input:read-write' )
+
+
+:required
+=========
+
+    /**
+     * returns all required elements
+     */
+    
+    µ( 'input:required' )
 
 
 :root
