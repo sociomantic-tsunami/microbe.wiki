@@ -351,20 +351,6 @@ Returns the root elements of the document
     µ( _selector ).root();
 
 
-selector
-========
-
-Returns the CSS selector for a microbe.
-
-.. code:: javascript
-
-    /**
-      * @return {String} combined selector string
-      */
-
-    µ( _selector ).selector();
-
-
 siblings
 ========
 
