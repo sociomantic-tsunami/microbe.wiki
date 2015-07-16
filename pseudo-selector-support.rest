@@ -172,7 +172,7 @@ full usage descriptions are after the quick reference list
 :drop
 =====
 
-..code:: javascript
+.. code:: javascript
 
     /**
      * returns all elements that are drop targets. HTML has a dropzone
