@@ -20,6 +20,8 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:disabled <#disabled>`_                     |
 +----------------------------------------------+
+| `:dir(direction) <#dirdirection>`_           |
++----------------------------------------------+
 | `:empty <#empty>`_                           |
 +----------------------------------------------+
 | `:enabled <#enabled>`_                       |
@@ -36,7 +38,7 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:gt(x) <#gtx>`_                             |
 +----------------------------------------------+
-| `:has(selector) <#has>`_                     |
+| `:has(selector) <#hasselector>`_             |
 +----------------------------------------------+
 | `:indeterminate <#indeterminate>`_           |
 +----------------------------------------------+
@@ -131,6 +133,17 @@ full usage descriptions are after the quick reference list
     µ( 'div:contains(moon)' );
 
 
+:default
+========
+
+..code:: javascript
+
+    /**
+     * selects all inputs and select boxes that are checked by default
+     */
+    µ( 'input:default' )
+
+
 :disabled
 =========
 
@@ -141,6 +154,17 @@ full usage descriptions are after the quick reference list
       */
 
     µ( 'input:disabled' );
+
+
+:dir(direction)
+====
+
+..code:: javascript
+
+    /**
+     * match elements by its directionality based on the document language
+     */
+    µ( 'div:dir(ltr)' )
 
 
 :empty
