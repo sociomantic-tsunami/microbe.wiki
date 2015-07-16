@@ -89,6 +89,8 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
 
 `map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
 
+`matches <https://github.com/sociomantic/microbe/wiki/modules---root.js#matches>`_
+
 `merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
 
 `noop <https://github.com/sociomantic/microbe/wiki/modules---root.js#noop>`_
