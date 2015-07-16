@@ -44,6 +44,10 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:indeterminate <#indeterminate>`_           |
 +----------------------------------------------+
+| `:in-range <#in-range>`_                     |
++----------------------------------------------+
+| `:lang(var) <#langvar>`_                     |
++----------------------------------------------+
 | `:last <#last>`_                             |
 +----------------------------------------------+
 | `:last-child <#last-child>`_                 |
@@ -57,6 +61,8 @@ full usage descriptions are after the quick reference list
 | `:last-of-type <#last-of-type>`_             |
 +----------------------------------------------+
 | `:link <#link>`_                             |
++----------------------------------------------+
+| `:local-link(x) <#local-linkx>`_                             |
 +----------------------------------------------+
 | `:not(S) <#notS>`_                           |
 +----------------------------------------------+
@@ -159,7 +165,7 @@ full usage descriptions are after the quick reference list
 
 
 :dir(direction)
-====
+===============
 
 .. code:: javascript
 
@@ -313,6 +319,29 @@ full usage descriptions are after the quick reference list
     µ( 'input:indeterminate' );
 
 
+:in-range
+=========
+
+.. code:: javascript
+
+    /**
+     * select the elements with a value inside the specified range.  
+     * based off of the min and max attributes declared in the tag
+     */
+    µ( 'input:in-range' )
+
+
+:lang(var)
+==========
+
+.. code:: javascript
+
+    /**
+     * match the elements based on the document language.  accepts wildcard characters
+     */
+    µ( 'div:lang(*-en)' )
+
+
 :last
 =====
 
@@ -364,6 +393,20 @@ full usage descriptions are after the quick reference list
       */
 
     µ( 'a:link' );
+
+
+:local-link(x)
+==============
+
+.. code:: javascript
+
+    /**
+     * returns all link tags that go to local links. If specified a depth
+     * filter can be added
+     */
+    µ( 'a:local-link' )
+    µ( 'a:local-link(2)' )
+
 
 
 :lt(X)
