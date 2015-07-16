@@ -22,6 +22,8 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:dir(direction) <#dirdirection>`_           |
 +----------------------------------------------+
+| `:drop <#drop>`_                             |
++----------------------------------------------+
 | `:empty <#empty>`_                           |
 +----------------------------------------------+
 | `:enabled <#enabled>`_                       |
@@ -165,6 +167,18 @@ full usage descriptions are after the quick reference list
      * match elements by its directionality based on the document language
      */
     µ( 'div:dir(ltr)' )
+
+
+:drop
+=====
+
+..code:: javascript
+
+    /**
+     * returns all elements that are drop targets. HTML has a dropzone
+     * attribute which specifies that an element is a drop target.
+     */
+    µ( 'div:drop' )
 
 
 :empty
