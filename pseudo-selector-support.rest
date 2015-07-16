@@ -654,6 +654,8 @@ full usage descriptions are after the quick reference list
 :optional
 =========
 
+.. code:: javascript
+
     /**
      * returns all optional elements
      */
@@ -690,6 +692,8 @@ full usage descriptions are after the quick reference list
 :read-only
 ==========
 
+.. code:: javascript
+
     /**
      * user-non-alterable content
      */
@@ -700,6 +704,8 @@ full usage descriptions are after the quick reference list
 :read-write
 ===========
 
+.. code:: javascript
+
     /**
      * user-alterable content
      */
@@ -709,6 +715,8 @@ full usage descriptions are after the quick reference list
 
 :required
 =========
+
+.. code:: javascript
 
     /**
      * returns all required elements
