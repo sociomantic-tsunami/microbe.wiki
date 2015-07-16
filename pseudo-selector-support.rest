@@ -679,7 +679,7 @@ full usage descriptions are after the quick reference list
 :parent
 =======
 
-..code:: javascript
+.. code:: javascript
 
     /**
      * returns the parents of an _el match.
