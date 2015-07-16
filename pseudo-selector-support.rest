@@ -62,7 +62,9 @@ full usage descriptions are after the quick reference list
 +----------------------------------------------+
 | `:link <#link>`_                             |
 +----------------------------------------------+
-| `:local-link(x) <#local-linkx>`_                             |
+| `:local-link(x) <#local-linkx>`_             |
++----------------------------------------------+
+| `:matches(s) <#matchess>`_                   |
 +----------------------------------------------+
 | `:not(S) <#notS>`_                           |
 +----------------------------------------------+
@@ -420,6 +422,17 @@ full usage descriptions are after the quick reference list
       */
 
     µ( 'a:lt(2)' );
+
+
+:matches(s)
+===========
+
+.. code:: javascript
+
+    /**
+     * returns elements that match any selectors
+     */
+     µ( 'div:matches(.example1, .example2)' )
 
 
 :not(S)
