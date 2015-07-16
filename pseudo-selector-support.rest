@@ -136,7 +136,7 @@ full usage descriptions are after the quick reference list
 :default
 ========
 
-..code:: javascript
+.. code:: javascript
 
     /**
      * selects all inputs and select boxes that are checked by default
