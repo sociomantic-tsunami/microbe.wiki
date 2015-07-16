@@ -159,7 +159,7 @@ full usage descriptions are after the quick reference list
 :dir(direction)
 ====
 
-..code:: javascript
+.. code:: javascript
 
     /**
      * match elements by its directionality based on the document language
