@@ -9,6 +9,6 @@ For the sake of not trying to keep 2 separate documents up to date, this has bee
 microbe developer's wiki
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-+ `code standards <code standards>`_
++ `code standards <code-standards>`_
 
 
