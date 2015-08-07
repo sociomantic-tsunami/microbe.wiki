@@ -3,24 +3,3 @@ Welcome to the microbe developer's wiki!
 For the sake of not trying to keep 2 separate documents up to date, this has been split from the main documentation to focus purely on the developer community of microbe.  If you are looking for general usage documentation please check the `Annotated Source <http://m.icro.be/doc>`_
 
 
-Microbe Basics
-==============
-
-Either selects or creates an HTML element and wraps it into a Microbe instance.
-
-Microbe supports many pseudo selectors.  A complete list and usage can be found in [[pseudo selector support]]
-
-.. code:: javascript
-
-    /** 
-      * µ('div#test')   ---> selection
-      * µ('<div#test>') ---> creation
-      *
-      * @param   {Element String Array}     _selector           HTML selector
-      * @param   {Element String Microbe}   _scope              scope to look inside
-      * @param   {Element or Array}         _elements           elements to fill Microbe with (optional)
-      *
-      * @return  {Microbe}
-      */
-
-    µ( _selector, [ _scope, _elements ] );
