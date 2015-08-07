@@ -3,7 +3,7 @@ Welcome to the microbe developer's wiki!
 
 For the sake of not trying to keep 2 separate documents up to date, this has been split from the main documentation to focus purely on the developer community of microbe.  
 
-**If you are looking for general usage documentation please check the**  `Annotated Source <http://m.icro.be/doc>`_ , otherwise `visit http://m.icro.be <http://m.icro.be>`_ for general info.
+**If you are looking for general usage documentation please check the**  `Annotated Source <http://m.icro.be/doc>`_ , otherwise visit `http://m.icro.be <http://m.icro.be>`_ for general info.
 
 
 microbe developer's wiki
