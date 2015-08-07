@@ -1,5 +1,10 @@
-Microbe Constructor
-===================
+Welcome to the microbe developer's wiki!
+
+For the sake of not trying to keep 2 separate documents up to date, this has been split from the main documentation to focus purely on the developer community of microbe.  If you are looking for general usage documentation please check the `Annotated Source <http://m.icro.be/doc>`_
+
+
+Microbe Basics
+==============
 
 Either selects or creates an HTML element and wraps it into a Microbe instance.
 
@@ -19,134 +24,3 @@ Microbe supports many pseudo selectors.  A complete list and usage can be found 
       */
 
     µ( _selector, [ _scope, _elements ] );
-
-
-`addClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#addClass>`_
-
-`append <https://github.com/sociomantic/microbe/wiki/modules---dom.js#append>`_
-
-`attr <https://github.com/sociomantic/microbe/wiki/modules---core.js#attr>`_
-
-`capitalise <https://github.com/sociomantic/microbe/wiki/modules---root.js#capitalise>`_
-
-`capitalize <https://github.com/sociomantic/microbe/wiki/modules---root.js#capitalize>`_
-
-`children <https://github.com/sociomantic/microbe/wiki/modules---core.js#children>`_
-
-`childrenFlat <https://github.com/sociomantic/microbe/wiki/modules---core.js#childrenflat>`_
-
-`css <https://github.com/sociomantic/microbe/wiki/modules---core.js#css>`_
-
-`debounce <https://github.com/sociomantic/microbe/wiki/modules---root.js#debounce>`_
-
-`each <https://github.com/sociomantic/microbe/wiki/modules---core.js#each>`_
-
-`emit <https://github.com/sociomantic/microbe/wiki/modules---events.js#emit>`_
-
-`extend <https://github.com/sociomantic/microbe/wiki/modules---core.js#extend>`_
-
-`filter <https://github.com/sociomantic/microbe/wiki/modules---core.js#filter>`_
-
-`find <https://github.com/sociomantic/microbe/wiki/modules---core.js#find>`_
-
-`first <https://github.com/sociomantic/microbe/wiki/modules---core.js#first>`_
-
-`get <https://github.com/sociomantic/microbe/wiki/modules---observe.js#get>`_
-
-`getParentIndex <https://github.com/sociomantic/microbe/wiki/modules---core.js#getParentIndex>`_
-
-`hasClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#hasClass>`_
-
-`html <https://github.com/sociomantic/microbe/wiki/modules---core.js#html>`_
-
-`http <https://github.com/sociomantic/microbe/wiki/modules---http.js#http>`_
-
-`extend <https://github.com/sociomantic/microbe/wiki/modules---root.js#extend>`_
-
-`identity <https://github.com/sociomantic/microbe/wiki/modules---root.js#identity>`_
-
-`indexOf <https://github.com/sociomantic/microbe/wiki/modules---core.js#indexOf>`_
-
-`insertAfter <https://github.com/sociomantic/microbe/wiki/modules---dom.js#insertAfter>`_
-
-`insertStyle <https://github.com/sociomantic/microbe/wiki/modules---root.js#insertStyle>`_
-
-`isArray <https://github.com/sociomantic/microbe/wiki/modules---root.js#isArray>`_
-
-`isEmpty <https://github.com/sociomantic/microbe/wiki/modules---root.js#isEmpty>`_
-
-`isFunction <https://github.com/sociomantic/microbe/wiki/modules---root.js#isFunction>`_
-
-`isObject <https://github.com/sociomantic/microbe/wiki/modules---root.js#isObject>`_
-
-`isUndefined <https://github.com/sociomantic/microbe/wiki/modules---root.js#isUndefined>`_
-
-`isWindow <https://github.com/sociomantic/microbe/wiki/modules---root.js#isWindow>`_
-
-`last <https://github.com/sociomantic/microbe/wiki/modules---core.js#last>`_
-
-`length <https://github.com/sociomantic/microbe/wiki/modules---core.js#length>`_
-
-`map <https://github.com/sociomantic/microbe/wiki/modules---core.js#map>`_
-
-`matches <https://github.com/sociomantic/microbe/wiki/modules---root.js#matches>`_
-
-`merge <https://github.com/sociomantic/microbe/wiki/modules---core.js#merge>`_
-
-`noop <https://github.com/sociomantic/microbe/wiki/modules---root.js#noop>`_
-
-`observe <https://github.com/sociomantic/microbe/wiki/modules---observe.js#observe>`_
-
-`observeOnce <https://github.com/sociomantic/microbe/wiki/modules---observe.js#observeOnce>`_
-
-`off <https://github.com/sociomantic/microbe/wiki/modules---events.js#off>`_
-
-`on <https://github.com/sociomantic/microbe/wiki/modules---events.js#on>`_
-
-`once <https://github.com/sociomantic/microbe/wiki/modules---root.js#once>`_
-
-`parent <https://github.com/sociomantic/microbe/wiki/modules---core.js#parent>`_
-
-`prepend <https://github.com/sociomantic/microbe/wiki/modules---dom.js#prepend>`_
-
-`poll <https://github.com/sociomantic/microbe/wiki/modules---root.js#poll>`_
-
-`push <https://github.com/sociomantic/microbe/wiki/modules---core.js#push>`_
-
-`ready <https://github.com/sociomantic/microbe/wiki/modules---dom.js#ready>`_
-
-`remove <https://github.com/sociomantic/microbe/wiki/modules---dom.js#remove>`_
-
-`removeClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#removeClass>`_
-
-`removeStyle <https://github.com/sociomantic/microbe/wiki/modules---root.js#removeStyle>`_
-
-`removeStyles <https://github.com/sociomantic/microbe/wiki/modules---root.js#removeStyles>`_
-
-`root <https://github.com/sociomantic/microbe/wiki/modules---core.js#root>`_
-
-`set <https://github.com/sociomantic/microbe/wiki/modules---observe.js#set>`_
-
-`siblings <https://github.com/sociomantic/microbe/wiki/modules---core.js#siblings>`_
-
-`siblingsFlat <https://github.com/sociomantic/microbe/wiki/modules---core.js#siblingsflat>`_
-
-`splice <https://github.com/sociomantic/microbe/wiki/modules---core.js#splice>`_
-
-`text <https://github.com/sociomantic/microbe/wiki/modules---core.js#text>`_
-
-`toArray <https://github.com/sociomantic/microbe/wiki/modules---core.js#toArray>`_
-
-`toString <https://github.com/sociomantic/microbe/wiki/modules---root.js#toString>`_
-
-`toggleClass <https://github.com/sociomantic/microbe/wiki/modules---core.js#toggleClass>`_
-
-`toString <https://github.com/sociomantic/microbe/wiki/modules---core.js#toString>`_
-
-`typeOf <https://github.com/sociomantic/microbe/wiki/modules---root.js#typeOf>`_
-
-`unobserve <https://github.com/sociomantic/microbe/wiki/modules---observe.js#unobserve>`_
-
-`version <https://github.com/sociomantic/microbe/wiki/modules---core.js#version>`_
-
-`xyzzy <https://github.com/sociomantic/microbe/wiki/modules---root.js#xyzzy>`_
