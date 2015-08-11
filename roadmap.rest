@@ -1,0 +1,5 @@
+this will try to be a comprehensive road map for the future of microbe.  right now it's just a list of vauge ideas
+
+- es6
+- enable microbe plugins
+- build microbe plugin template
