@@ -1,0 +1,65 @@
+The following code standards should be applied to any contribution to microbe. It is important to keep the code base clean and readable both for human readability and the autogeneration of the documentation.
+
+.. code:: javascript
+    
+
+    /**
+     * ## exampleFunction
+     *
+     * probably doesnt make sense on it's own, but contains examples of all the
+     * code standards
+     *
+     * @param {Object} Microbe          incoming microbe for some reason
+     *
+     * @return _Microbe_ reference to original microbe (set)
+     * @return _Array_  array of values (get)
+     */
+    var example = function( µMicrobe )
+    {
+        var sayHi = function()
+        {
+            console.log( 'what up, yo?' )
+        };
+
+        var µDivs       = µ( 'div' );
+        var µDivsHeight = µDivs.css( 'height' );
+
+        if ( µDivs.length === 1 )
+        {
+            µDivs = µDivs.childrenFlat();
+        }
+
+        var lenj    = µDivs.length;
+        var styles  = new Array( lenj );
+        for ( var j = 0; j < lenj; j++ )
+        {
+            styles[ j ] = _getCss( µDivs[ j ] );
+        }
+
+        return styles;
+    };
+
++ indentation - 4 spaces, no tabs
+
++ align clumps of variables for easy reading.  The equals sign should be pushed to the next tab after the last variable
+
++ add spaces between parenthesis and their content
+
++ functions curly brackets should be on the next line
+
++ all variables should be in camelCase
+
++ leave empty lines in between sections that have a different purpose
+
++ always put a space seperating keywords (if, else, etc) and their parenthesis
+
++ functions dont get any spaces inside the parenthesis if they're empty
+
++ if anything would be used more than once, it should be put into a variable
+
++ always set the length of for loops into a variable
+
++ for filling arrays, if you know the length of a new array, set the langth; dont just push
+
++ functions should be less than 40 lines (sometimes up to 60 is acceptable when necessary)
+
