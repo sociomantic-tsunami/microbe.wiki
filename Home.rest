@@ -10,5 +10,6 @@ microbe developer's wiki
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 + `code standards <code-standards>`_
++ `roadmap <roadmap>`_
 
 
