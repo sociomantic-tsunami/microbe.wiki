@@ -39,6 +39,7 @@ The following code standards should be applied to any contribution to microbe. I
         return styles;
     };
 
+
 + indentation - 4 spaces, no tabs
 
 .. code:: javascript
@@ -48,6 +49,7 @@ The following code standards should be applied to any contribution to microbe. I
         a = '';
     }
 
+
 + align clumps of variables for easy reading.  The equals sign should be pushed to the next tab after the last variable
 
 .. code:: javascript
@@ -55,11 +57,13 @@ The following code standards should be applied to any contribution to microbe. I
     var a = 'moon';
     a     = 'doge ' + a;
 
+
 + add spaces between parenthesis and their content
 
 .. code:: javascript
 
         µ( 'body' ).addClass( 'example' );
+
 
 + curly brackets should be on the next line
 
@@ -83,15 +87,57 @@ The following code standards should be applied to any contribution to microbe. I
 
 + leave empty lines in between sections that have a different purpose
 
-+ always put a space seperating keywords (if, else, etc) and their parenthesis
+    var µBody         = µ( 'body' );
+    var µBodyIsHidden = µBody.hasClass( 'hidden' );
+
+
++ always put a space separating keywords (if, else, etc) and their parenthesis
+
+.. code:: javascript
+
+    if ( true )
+    {
+        return true;
+    }
+    else if ( !true )
+    {
+        return false;
+    }
+
 
 + functions dont get any spaces inside the parenthesis if they're empty
 
+.. code:: javascript
+
+    function()
+    {
+        return null;
+    }
+
+
 + if anything would be used more than once, it should be put into a variable
+
+.. code:: javascript
+                    
+    var µBody       = µ( 'body' );
+    var bodyHtml    = µBody.html();
+    µBody.addClass( 'example' );
 
 + always set the length of for loops into a variable
 
-+ for filling arrays, if you know the length of a new array, set the langth; dont just push
+.. code:: javascript
+
+    for ( var i = 0, lenI = µDiv.length; i < lenI; i++ )
+
+
++ for filling arrays, if you know the length of a new array, set the length; don't just push
+ 
+    .. code:: javascript
+
+    var lenI = µDiv.length;
+    var res  = new Array( lenI );
+    for ( var i = 0; i < lenI; i++ )
+
 
 + functions should be less than 40 lines (sometimes up to 60 is acceptable when necessary)
 
