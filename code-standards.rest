@@ -6,7 +6,7 @@ The following code standards should be applied to any contribution to microbe. I
     /**
      * ## exampleFunction
      *
-     * probably doesnt make sense on it's own, but contains examples of all the
+     * probably doesn't make sense on it's own, but contains examples of all the
      * code standards
      *
      * @param {Object} Microbe          incoming microbe for some reason
@@ -39,6 +39,45 @@ The following code standards should be applied to any contribution to microbe. I
         return styles;
     };
 
+
+comments
+~~~~~~~~
+
+these rules are decided by the documentation autogeneration engine
+
++ comments should be blocks formatted. line comments should not be used unless absolutely necessary.  if you think you need line functions to describe the function, there's a good chance that that function should be more than one function.  
+
+
++ double hash before the function name.
+
+.. code:: javascript
+
+    /**
+     * ## buildTheThing
+
+
++ short description of the function
+
+.. code:: javascript
+
+     * this builds the thing
+
++ each parameter that the function takes should display the type, the name, and it's purpose, separated by 1 space.  the type should be first, capitalized, and surrounded by curly brackets.
+
+.. code:: javascript
+
+     * @param {String} _string the string to check
+
+
++ the return should be display the type and it's purpose (unless Void), separated by 1 space.  the type should be first, capitalized, and surrounded by underscores.
+
+.. code:: javascript
+
+     * @return _Number_ string length
+
+
+code
+~~~~
 
 + indentation - 4 spaces, no tabs
 
