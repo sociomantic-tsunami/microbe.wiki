@@ -3,3 +3,4 @@ this will try to be a comprehensive road map for the future of microbe.  right n
 - es6
 - enable microbe plugins
 - build microbe plugin template
+- set a way to modularly build "what you need" microbe, as well as a naming convention to accurately describe the build to avoid version confusion
