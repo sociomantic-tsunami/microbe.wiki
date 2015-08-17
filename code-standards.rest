@@ -41,13 +41,45 @@ The following code standards should be applied to any contribution to microbe. I
 
 + indentation - 4 spaces, no tabs
 
+.. code:: javascript
+
+    if ( true )
+    {
+        a = '';
+    }
+
 + align clumps of variables for easy reading.  The equals sign should be pushed to the next tab after the last variable
+
+.. code:: javascript
+
+    var a = 'moon';
+    a     = 'doge ' + a;
 
 + add spaces between parenthesis and their content
 
-+ functions curly brackets should be on the next line
+.. code:: javascript
+
+        µ( 'body' ).addClass( 'example' );
+
++ curly brackets should be on the next line
+
+.. code:: javascript
+
+    function()
+    {
+        if ( true )
+        {
+            a = '';
+        }
+    }
 
 + all variables should be in camelCase
+
+.. code:: javascript
+
+    var µBody         = µ( 'body' );
+    var µBodyIsHidden = µBody.hasClass( 'hidden' );
+    
 
 + leave empty lines in between sections that have a different purpose
 
