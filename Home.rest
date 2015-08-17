@@ -1,5 +1,5 @@
-Welcome to the microbe developer's wiki!
-========================================
+Welcome µ developers! \o/
+=========================
 
 For the sake of not trying to keep 2 separate documents up to date, this has been split from the main documentation to focus purely on the developer side of microbe.  
 
