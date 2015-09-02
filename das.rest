@@ -5,21 +5,21 @@ microbe is a javascript library to aid in DOM manipulation as well as facilitati
 
 microbe aims to be modular and expandable. It’s separated into several modules:
 
-    + Selector engine with CSS4 selector support and base functions (find, filter, siblings, children, … )
++ Selector engine with CSS4 selector support and base functions (find, filter, siblings, children, … )
 
-    + Core helpers (class, extend, text, attributes … )
++ Core helpers (class, extend, text, attributes … )
 
-    + DOM helpers (append, insertAfter, prepend … )
++ DOM helpers (append, insertAfter, prepend … )
 
-    + Type helpers(isUnidentified, isArray, isWindow, … )
++ Type helpers(isUnidentified, isArray, isWindow, … )
 
-    + HTTP helpers making use of Promises (get, post, … )
++ HTTP helpers making use of Promises (get, post, … )
 
-    + Object.observe watches objects for changes. It can also watch itself for changes in element get/set data
++ Object.observe watches objects for changes. It can also watch itself for changes in element get/set data
 
-    + Events - binding and emitting custom events
++ Events - binding and emitting custom events
 
-    + See the full list `in the docs <http://m.icro.be/doc>`_
++ See the full list `in the docs <http://m.icro.be/doc>`_
 
 
 microbes are always array-like for consistency and can be extended and merged very easily.
